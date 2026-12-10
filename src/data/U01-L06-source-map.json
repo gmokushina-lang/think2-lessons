@@ -1,0 +1,148 @@
+{
+  "programme": {
+    "sequence": 6,
+    "week": 3,
+    "canDo": "Give an independent 60–90-second talk with examples and follow-up answers",
+    "vocabulary": "Retrieval: personality, collocations, encouragement",
+    "grammar": "Present Perfect vs Past Simple (consolidation)",
+    "mainSkill": "Project + speaking",
+    "celtastages": "Retrieval → Mission/criteria → Planning → Freer task → Delayed feedback → Reflection",
+    "ogeIntegration": "Speaking 3: four-point adapted monologue",
+    "ogeNote": "Teacher-authored preparation bridge; not an official OGE task or marking scale.",
+    "finalTask": "Present a role model and answer three questions",
+    "homework": "Rerecord after feedback; mini vocabulary quiz",
+    "textbookPages": "SB p.12–19",
+    "sourceRow": "110 уроков, row9; original JSON sequence6"
+  },
+  "scope": "Teacher-authored programme project drawing on already taught SB12–19. It is not a new numbered textbook exercise, not a repeat of every Unit1 exercise, and not the subsequent R01 progress check.",
+  "sourceMap": [
+    {
+      "source": "SB13 ex7–8; TB T13",
+      "use": "Recall eight adjectives through four-image pages and explain a quality using an action.",
+      "status": "Author retrieval from previously completed content",
+      "key": "active; cheerful; laid-back; creative; positive; talented; brave; charming"
+    },
+    {
+      "source": "SB13 ex9–10; TB T13",
+      "use": "Retain choosing somebody admirable and supporting qualities with examples; source-person or fictional alternative protects personal choice.",
+      "status": "Project transfer, not full repeat of original lesson"
+    },
+    {
+      "source": "SB17 ex7–8; TB T17",
+      "use": "Short optional collocation retrieval and relevant chunks in learner plan.",
+      "key": "make a mistake/an appearance; do your best/work; get a job/a reputation; lose a race/your life; take a risk/a photograph; form a group/an opinion. The six leftovers accept have; do not mark it uniquely correct.",
+      "status": "Only selected relevant chunks; don't force all twelve into a talk"
+    },
+    {
+      "source": "SB16–17 ex5–6; TB T17",
+      "use": "Brief diagnostic tense choices, then selective clarification; finished event vs experience, not a new grammar presentation.",
+      "key": "Past Simple for specified finished past; Present Perfect for experience/continuing relevance with no finished-time specification."
+    },
+    {
+      "source": "SB18 Key Language ex5–7; TB T18",
+      "use": "Recall fitting encouragement in short response; optional teacher support before project.",
+      "key": [
+        "That's a great idea.",
+        "You've got to make it happen.",
+        "You should definitely do it.",
+        "I'll help you if you want."
+      ],
+      "status": "Not a compulsory component of descriptive monologue"
+    },
+    {
+      "source": "SB17 ex10 + SB19 ex5–6; TB T17/T19; U01-L05 saved draft/revision",
+      "use": "Use previous text only as evidence store; transform into keywords and oral four-point structure.",
+      "status": "Do not write a second full passage or reread it as an independent talk"
+    },
+    {
+      "source": "Corrected programme U01-L06",
+      "use": "60–90-second talk, three follow-ups, second take, rerecord and mini-quiz homework.",
+      "status": "Teacher-authored project; OGE-style four-point bridge, not an official FIPI assessment"
+    },
+    {
+      "source": "SB13 familiar profile facts; SB14 just/already/yet rules",
+      "use": "Four added teacher-authored marker, placement and participle revision items before project preparation. Keys: just; yet; has already run; has never studied.",
+      "status": "Supplementary recycling of previously taught language; not substitution for original source exercises"
+    }
+  ],
+  "stageMap": [
+    {
+      "id": "project-hook",
+      "source": "SB p.13 familiar people; programme project lead-in",
+      "time": "0–3 min",
+      "action": "Choose a person. What would you like to hear about them?"
+    },
+    {
+      "id": "project-words",
+      "source": "SB p.13 ex.6–8 vocabulary recycled; original eight words",
+      "time": "3–7 min",
+      "action": "Match four words to pictures. Then give one example."
+    },
+    {
+      "id": "project-chunks",
+      "source": "SB p.17 ex.7 collocations, author-made retrieval subset",
+      "time": "7–10 min",
+      "action": "Choose a verb. Say the phrase and one short example."
+    },
+    {
+      "id": "project-time",
+      "source": "SB p.13 exact profile facts; U01-L03 consolidation",
+      "time": "10–14 min",
+      "action": "Try the verb form first. Explain the time clue."
+    },
+    {
+      "id": "review-perfect",
+      "source": "SB pp.13–14 familiar language; teacher-authored revision",
+      "time": "14–18 min",
+      "action": "Try an answer. Choose a hint only if you need it."
+    },
+    {
+      "id": "project-mission",
+      "source": "Corrected programme U01-L06; author-made OGE Speaking 3 bridge",
+      "time": "18–20 min",
+      "action": "Read the four points. What does your listener need to learn?"
+    },
+    {
+      "id": "choose-person",
+      "source": "SB p.13 full original profiles; L05 own planning as optional input",
+      "time": "20–24 min",
+      "action": "Choose a book person or your own. Keep two useful facts."
+    },
+    {
+      "id": "project-plan",
+      "source": "Programme project; SB p.17 ex.10 and p.19 ex.5–6 as prior-learning links",
+      "time": "24–30 min",
+      "action": "Plan one point at a time. Use examples you can explain."
+    },
+    {
+      "id": "project-rehearse",
+      "source": "Programme preparation; SB p.18 Key Language recycled",
+      "time": "30–33 min",
+      "action": "Tell one point. Let your listener ask about it."
+    },
+    {
+      "id": "project-talk",
+      "source": "Corrected programme U01-L06 final task",
+      "time": "33–37 min",
+      "action": "Speak from your notes. Then answer three questions."
+    },
+    {
+      "id": "feedback",
+      "source": "Programme delayed feedback; actual learner output",
+      "time": "37–42 min",
+      "action": "Keep a strong idea. Improve one useful sentence."
+    },
+    {
+      "id": "project-retry",
+      "source": "Programme freer task → feedback transfer",
+      "time": "42–47 min",
+      "action": "Try again with less help. Answer a follow-up naturally."
+    },
+    {
+      "id": "project-exit",
+      "source": "Corrected programme U01-L06 homework; R01 next",
+      "time": "47–50 min",
+      "action": "Choose what you can do. Set your recording goal."
+    }
+  ]
+}

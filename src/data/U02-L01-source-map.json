@@ -1,0 +1,771 @@
+{
+  "id": "U02-L01",
+  "title": "The loneliest schoolboy",
+  "minutes": 50,
+  "framework": "C Reading with post-text speaking; Present Perfect contextual noticing only.",
+  "programme": {
+    "sequence": 8,
+    "spreadsheetRow": 11,
+    "canDo": "Understand a text about an unusual school and compare it with own experience",
+    "vocabulary": "school life; school facilities; school subjects",
+    "grammar": "Present Perfect: contextual noticing; full for/since teaching is U02-L02.",
+    "finalTask": "Explain two advantages and disadvantages of a very small school",
+    "homework": "Answer4reading questions;5school-life phrases",
+    "bridge": "Teacher-authored evidence/inference practice, not an official OGE test."
+  },
+  "verification": {
+    "studentBook": "Printed20–21, PDF zero-based19–20",
+    "teacherBook": "T20–T21, PDF zero-based33–34",
+    "article": "Column order visually verified from rendered SB21. Paragraph4 crosses left→right column; retain every sentence.",
+    "audio": "SBex4 printed2.01; file exists C:/Users/Галинка/Downloads/Think_2nd_Ed_2_Class_Audio/Thk2e_BE_L2_SB_Unit_2_p20_t01.mp3. Filename/text mapping available; agent has not auditioned sound. Parent must check media.",
+    "video": "Thk2e_BrE_L2_Unit_02_doc.mp4 exists, but content mapping to GetTHINKING04 not verified by this agent; optional extension until inspected.",
+    "workbook": "Programme homework refers to reading questions+phrases, not workbook; no invented WB exercise number."
+  },
+  "article": {
+    "title": "THE LONELIEST SCHOOLBOY IN BRITAIN",
+    "paragraphs": [
+      "Imagine a school where you are the only student – where you come first in every test. Welcome to the life of ten-year-old Aron Anderson, who goes to school in Out Skerries, a group of small, remote islands in Scotland. Aron has been the only boy at his school for two months.",
+      "The Out Skerries Islands, which are around 280 km from the coast of Scotland, are home to about 70 people. The nearest town is Lerwick on the Shetland Islands. You can only get there by boat and it takes two and a half hours. Apart from Aron’s school, there are two shops, a church and a community hall on the islands.",
+      "Aron isn’t the only child on the islands and he hasn’t always been the only student at the school. Until July there were several other children there, including Aron’s two brothers. But now they are older, so they go to the secondary school in Lerwick. They only go back to their homes at the weekend. Aron has been the only student since September.",
+      "The school is very small. It has two classrooms, an art room, a music room and a library. Each week Aron studies Maths, English, Science and Art with the same teacher. She also gives him PE lessons. This is usually an hour-long walk around the islands. He also has the school playground all to himself. Of course, there is one problem. He has no one to play with.",
+      "What’s more, Aron’s education isn’t cheap. It costs the UK government £75,357 each year. That is twice the price it costs parents to send a child to Britain’s most famous private school, Eton. Some people want to close down the school. They think it is too much money to spend on one child’s education.",
+      "Aron has lived in Out Skerries since he was born and loves the outdoor life. He enjoys exploring the islands on his bike and diving into the sea from the pier. Like most boys his age, he also likes watching TV and playing on his games console.",
+      "But his mother, who works in one of the shops on the islands, is worried that Aron might get lonely. She would like to see more families with children coming to live there. A lot of people have moved away since the local salmon factory closed ten years ago. That’s why there are so few children on the islands and why Aron has found himself being known as the loneliest schoolboy in Britain."
+    ],
+    "note": "Preserve source account as historical textbook narrative; do not present age, cost or demographic figures as verified current2026 facts."
+  },
+  "exercises": [
+    {
+      "n": 1,
+      "page": 20,
+      "instruction": "Look at the photos. Does your school have these rooms or places?",
+      "items": "Four original photos1–4; preserve the original images/order. Parent should extract or visually identify room labels; agent does not guess exact photo identity from OCR.",
+      "answer": "Students’ own answers.",
+      "interaction": "Select a source photo, say yes/no or compare with a fictional school. Never replace the school facilities with unrelated pictures."
+    },
+    {
+      "n": 2,
+      "page": 20,
+      "instruction": "Write a list of all the things you think a school should offer as well as a good education. Then compare with a partner.",
+      "example": "A school should offer students the chance to talk about any problems they might have in their lives.",
+      "answer": "Students’ own answers.",
+      "interaction": "Short list first; teacher becomes partner; learner chooses one priority and explains."
+    },
+    {
+      "n": 3,
+      "page": 20,
+      "instruction": "Look at the photos and the title on the next page. Why do you think this boy is the ‘loneliest schoolboy in Britain’? Read the text quickly to check your ideas.",
+      "answer": "Because he’s the only student at his school.",
+      "interaction": "Prediction recorded before article. First read with gist purpose; compare prediction without detail question overload."
+    },
+    {
+      "n": 4,
+      "page": 20,
+      "instruction": "Read and listen to the article again. Choose the correct answer to these questions.",
+      "track": "2.01",
+      "items": [
+        {
+          "n": 1,
+          "question": "What do we learn about the Out Skerries Islands from the text?",
+          "options": [
+            "They are on the coast of Scotland.",
+            "There is a small airport.",
+            "It takes two and a half hours to get to the nearest town.",
+            "There is one shop on the island."
+          ],
+          "answer": "C",
+          "evidence": "You can only get there by boat and it takes two and a half hours.",
+          "paragraph": 2
+        },
+        {
+          "n": 2,
+          "question": "Why is Aron the only child at the school?",
+          "options": [
+            "No other children live on the islands.",
+            "The government can’t afford to send more children there.",
+            "The other children are taught by their parents.",
+            "The other children are too old for the school."
+          ],
+          "answer": "D",
+          "evidence": "But now they are older, so they go to the secondary school in Lerwick.",
+          "paragraph": 3
+        },
+        {
+          "n": 3,
+          "question": "Why do some people complain about Aron’s education?",
+          "options": [
+            "They think it’s not good for him to have no friends at the school.",
+            "They don’t think he’s learning the right things.",
+            "They think it costs too much.",
+            "They think he should be sent to private school."
+          ],
+          "answer": "C",
+          "evidence": "They think it is too much money to spend on one child’s education.",
+          "paragraph": 5
+        },
+        {
+          "n": 4,
+          "question": "How has the island changed over the last ten years?",
+          "options": [
+            "There are more shops.",
+            "More families are coming to the island.",
+            "It’s not as safe as it was.",
+            "There is less work there."
+          ],
+          "answer": "D",
+          "evidence": "A lot of people have moved away since the local salmon factory closed ten years ago.",
+          "paragraph": 7,
+          "inference": "Factory closure reduces local work; explain the causal inference rather than falsely presenting D as a verbatim quotation."
+        }
+      ],
+      "answer": "1C 2D 3C 4D",
+      "keySource": "TB T20",
+      "interaction": "One large question with all original A–D options; independent choice then select article evidence. Audio original source available during this rereading stage; don't substitute new narration."
+    },
+    {
+      "n": 5,
+      "page": 20,
+      "instruction": "Think of three questions you would like to ask Aron and write them in your notebook.",
+      "printedExamples": [
+        "What’s the best part of your school day?",
+        "Do you miss your brothers?",
+        "Do you like always coming first in every test?"
+      ],
+      "answer": "Students’ own questions.",
+      "interaction": "Three editable question fields with optional printed examples; learner can use/change examples; not compulsory MCQ."
+    },
+    {
+      "n": 6,
+      "page": 20,
+      "instruction": "Work in pairs. Take turns to be Aron. Ask and answer your questions from Exercise5.",
+      "printedModel": [
+        {
+          "speaker": "A",
+          "text": "What’s the best part of your school day?"
+        },
+        {
+          "speaker": "B",
+          "text": "PE. I love being outside."
+        }
+      ],
+      "answer": "Open role-play using source facts; feelings/unknown details are role-play inference and should be labelled.",
+      "interaction": "Teacher partner; change roles; keep saved three questions. Show source evidence as optional support, not a fully scripted invented interview."
+    },
+    {
+      "n": 7,
+      "page": 21,
+      "instruction": "Read the statements. Tick (✓) the things that you think Aron is probably not learning at his school.",
+      "items": [
+        "Everyone is different and that’s a good thing.",
+        "Teamwork is important to achieve things in life.",
+        "We need to learn to respect the natural world.",
+        "It is important to be friendly and help others.",
+        "It is important to know how to spend time on your own.",
+        "It’s good to learn how to get on with people of different ages."
+      ],
+      "suggestedTicks": [
+        1,
+        2,
+        4,
+        6
+      ],
+      "keySource": "TB T21",
+      "answerPolicy": "Suggested interpretation, not a unique factual key. Source explicitly asks what YOU THINK he is PROBABLY NOT learning; accept supported alternatives.",
+      "interaction": "Tick each independent stance; record a reason for selected disputed statements."
+    },
+    {
+      "n": 8,
+      "page": 21,
+      "instruction": "Compare your ideas with a partner.",
+      "printedModel": [
+        {
+          "speaker": "A",
+          "text": "I think he is learning how to get on with people of different ages."
+        },
+        {
+          "speaker": "B",
+          "text": "Why?"
+        },
+        {
+          "speaker": "A",
+          "text": "Well, he has all that time with just his teacher."
+        },
+        {
+          "speaker": "B",
+          "text": "Yes, I agree with you."
+        }
+      ],
+      "answer": "Open justified comparison. The printed model supports a contrary view to suggested TBtick6; preserve it.",
+      "interaction": "Learner/teacher choose one real disagreement, exchange reasons; do not auto-mark opinion wrong."
+    },
+    {
+      "n": 9,
+      "page": 21,
+      "instruction": "In small groups, discuss these questions.",
+      "items": [
+        "Which of the things from the list in Exercise7 do you think are important to learn?",
+        "What would you add to your personal list of important things to learn?"
+      ],
+      "answer": "Students’ own ideas with reasons.",
+      "interaction": "Teacher-partner adaptation preserves both questions. Feed into programme's two advantages+two disadvantages comparison."
+    }
+  ],
+  "sourceMap": [
+    [
+      "ex1",
+      "school-photos",
+      "Context/comparison"
+    ],
+    [
+      "ex2+printedexample",
+      "school-offers",
+      "Personal response/context"
+    ],
+    [
+      "ex3prediction",
+      "predict",
+      "Purpose before text"
+    ],
+    [
+      "ex3fullarticle",
+      "gist",
+      "Independent gist check"
+    ],
+    [
+      "TBblockingwords",
+      "blocking",
+      "Necessary vocabulary before detail"
+    ],
+    [
+      "ex4all4questions/all16options",
+      "detail",
+      "Read-and-listen/evidence"
+    ],
+    [
+      "articlePPexamples",
+      "notice",
+      "Contextual noticing, not fullgrammar"
+    ],
+    [
+      "ex5all3questions+printedexamples",
+      "ask-aron",
+      "Preparation"
+    ],
+    [
+      "ex6bothroles+model",
+      "roleplay",
+      "Post-text speaking"
+    ],
+    [
+      "ex7all6statements",
+      "values",
+      "Inference/opinion"
+    ],
+    [
+      "ex8completeprintedmodel",
+      "compare",
+      "Justification"
+    ],
+    [
+      "ex9bothquestions+programmefinal",
+      "discussion",
+      "Transfer"
+    ],
+    [
+      "programmehomework",
+      "feedback-exit",
+      "Feedback/nextstep"
+    ]
+  ],
+  "stages": [
+    {
+      "id": "school-photos",
+      "time": "0–4",
+      "aim": "Activate school-facility vocabulary and source comparison.",
+      "say": "Look at the four photos. Does your school have these places? You can point first.",
+      "procedure": "Keep source photos1–4. Ask one or two relevant comparisons; learner may use a fictional school. If remote is blocking the upcoming prediction, convey it briefly here without opening article.",
+      "icq": [
+        [
+          "Must your answer match another student's school?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "school-offers",
+      "time": "4–7",
+      "aim": "Establish purpose beyond academic subjects.",
+      "say": "What else should a school offer? Write a short list, then compare with me.",
+      "procedure": "Preserve ex2 and full example. Short keywords first; learner chooses most important item and reason. No complete teacher list before attempt.",
+      "icq": [
+        [
+          "A long essay or short list?",
+          "A short list."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "predict",
+      "time": "7–9",
+      "aim": "Create a gist reading purpose.",
+      "say": "Look at the title and photos. Why might he be the loneliest schoolboy? Make one prediction.",
+      "procedure": "Article initially closed; record tentative answer. Explain prediction can be wrong. Check only necessary remote meaning if still needed.",
+      "icq": [
+        [
+          "Read the whole article before predicting?",
+          "No."
+        ]
+      ],
+      "ccq": [
+        [
+          "Is a prediction certain?",
+          "No."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "gist",
+      "time": "9–12",
+      "aim": "Read independently for the central reason.",
+      "say": "Read quickly. Check why he is called the loneliest schoolboy. Don't stop at every unfamiliar word.",
+      "procedure": "Full article available in correct paragraph order; no keys highlighted. About2minutes read, brief comparison with prediction. TB answer: only student at school, NOT only child on islands.",
+      "icq": [
+        [
+          "Every detail or the main reason?",
+          "The main reason."
+        ]
+      ],
+      "ccq": [
+        [
+          "Is he the only child on the islands?",
+          "No."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "blocking",
+      "time": "12–15",
+      "aim": "Remove only vocabulary essential for detailed comprehension.",
+      "say": "Point to the remote place, the pier and the factory. Is a private school normally paid for by parents?",
+      "procedure": "TBwords remote/private school/pier/factory. Elicit meaning from context/pictures; brief CCQs and model. Avoid teaching a long new vocabulary list before comprehension.",
+      "icq": [
+        [
+          "Do we need every new word before answering?",
+          "No."
+        ]
+      ],
+      "ccq": [
+        [
+          "Remote: near busy centres or far away?",
+          "Far away."
+        ],
+        [
+          "Can a boat stop at a pier?",
+          "Yes."
+        ],
+        [
+          "Are things made or processed in a factory?",
+          "Yes."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "detail",
+      "time": "15–23",
+      "aim": "Choose all four original answers and justify evidence.",
+      "say": "Read and listen again. Choose A,B,C or D. Then show the words that support your choice.",
+      "procedure": "Set question before replay. Original2.01 supports source rereading; allow independent read first if audio longer than available. One MCQ per large page. All16options and full article accessible; attempt→self-check→teacher reveal. Q4 is causal inference from factoryclosure, not verbatimD.",
+      "icq": [
+        [
+          "Choose first or show the key first?",
+          "Choose first."
+        ]
+      ],
+      "ccq": [
+        [
+          "Does '280km from the coast' mean 'on the coast'?",
+          "No."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy.",
+      "answers": "1C2D3C4D"
+    },
+    {
+      "id": "notice",
+      "time": "23–26",
+      "aim": "Notice continuing situations in the reading without preteaching next lesson.",
+      "say": "Find 'Aron has been…for two months' and 'since September'. Are these situations connected to the time of this story?",
+      "procedure": "Display source phrases; check startedbefore/continuesstorynow. Teacher can explain duration vs startingpoint in one contextual contrast. No exhaustive for/since rules, worksheet or new tense test; full treatment belongs U02-L02.",
+      "icq": [
+        [
+          "Are we doing the next grammar lesson now?",
+          "No."
+        ]
+      ],
+      "ccq": [
+        [
+          "Did the situation start before the story's present?",
+          "Yes."
+        ],
+        [
+          "Is it continuing in the story?",
+          "Yes."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "ask-aron",
+      "time": "26–29",
+      "aim": "Prepare three source-relevant questions.",
+      "say": "Write three questions you would like to ask Aron. The printed examples can help after your first idea.",
+      "procedure": "Keep all three original examples available on request. Check question meaning; brief form repair only if it blocks asking. Don't replace own question production with choosing a bank.",
+      "icq": [
+        [
+          "How many questions?",
+          "Three."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "roleplay",
+      "time": "29–34",
+      "aim": "Exchange information from the article in both roles.",
+      "say": "You are Aron first. I will ask your questions. Then we change roles.",
+      "procedure": "Preserve two-turn printed model and all saved questions. Answers grounded in article; unknown emotions allowed as labelled roleplay, not fact. Teacher models one brief exchange only if needed. No invented synthetic interview audio.",
+      "icq": [
+        [
+          "Do we keep the same role throughout?",
+          "No."
+        ]
+      ],
+      "ccq": [
+        [
+          "Can we claim a guessed feeling is a fact in the article?",
+          "No."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "values",
+      "time": "34–38",
+      "aim": "Distinguish factual evidence from judgement about learning.",
+      "say": "Tick what you think Aron is probably not learning. Be ready to give one reason.",
+      "procedure": "All six statements; independent choices before TBsuggestion. Check achieve/respect only as needed. Teacher-only suggestedticks1,2,4,6, not automaticright/wrong. Consider possible learning from adults/outdoorlife; no deficit judgement of a real child as fact.",
+      "icq": [
+        [
+          "Are you ticking what he IS learning or probably NOT learning?",
+          "Probably not learning."
+        ]
+      ],
+      "ccq": [
+        [
+          "Does the article prove everything he cannot learn?",
+          "No."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "compare",
+      "time": "38–41",
+      "aim": "Compare and justify different interpretations.",
+      "say": "Show me one choice. I may have a different view. Explain why.",
+      "procedure": "Read full ex8model, which supports learning acrossages despite TBtick6. Teacher chooses genuine contrast; prompts 'What in the text supports that?' Accept disagreement with a reason.",
+      "icq": [
+        [
+          "Must you agree with me?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "discussion",
+      "time": "41–47",
+      "aim": "Connect learning priorities with a balanced small-school evaluation.",
+      "say": "Which things in the list matter most? What would you add? Now explain two advantages and two disadvantages of a very small school.",
+      "procedure": "Preserve BOTH ex9questions.30–45snotes then discussion. Programme final is author bridge: two advantages and two disadvantages; label as programme extension. Optional stems Oneadvantageis…because… / However,… . Personal comparison optionalfiction, not private schooldetails. Listener decides which tradeoff matters most.",
+      "icq": [
+        [
+          "How many advantages and disadvantages?",
+          "Two of each."
+        ]
+      ],
+      "ccq": [
+        [
+          "Can something be an advantage for one person and a disadvantage for another?",
+          "Yes."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    },
+    {
+      "id": "feedback-exit",
+      "time": "47–50",
+      "aim": "Respond to content, repair actual language and set exact homework.",
+      "say": "Which point was most convincing? Let us improve one real line. At home, answer the four reading questions and collect five school-life phrases.",
+      "procedure": "Actual feedback only. Homework source4MCQs can become written answers to SAME4questionstems; no invented newbookexercise.5phrases sourcebased: come first in a test; go to secondary school; have PE lessons; play in the playground; get on with people. This is programme-homework adaptation, not TB's optional ten-thingslist.",
+      "icq": [
+        [
+          "How many reading answers and phrases?",
+          "Four answers and five phrases."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Wait; allow point/keywords before an oral sentence; optional short stems after an attempt. Personal information optional.",
+      "challenge": "Ask for textual evidence or a reason, not extra unrelated work.",
+      "feedback": "Self-check then teacher comparison; content before delayed accuracy."
+    }
+  ],
+  "mfp": {
+    "blocking": [
+      {
+        "word": "remote",
+        "ipa": "/rɪˈməʊt/",
+        "meaning": "Far from centres of population/activity.",
+        "ccq": [
+          "Close to a big town?",
+          "No."
+        ],
+        "model": "a remote island"
+      },
+      {
+        "word": "private school",
+        "ipa": "/ˌpraɪ.vət ˈskuːl/",
+        "meaning": "A school funded through fees rather than the ordinary state system in this context.",
+        "ccq": [
+          "Do parents usually pay fees?",
+          "Yes."
+        ],
+        "model": "a private school"
+      },
+      {
+        "word": "pier",
+        "ipa": "/pɪə/",
+        "meaning": "A structure extending over water where people can walk or boats can stop.",
+        "ccq": [
+          "Does it go over the water?",
+          "Yes."
+        ],
+        "model": "dive into the sea from the pier"
+      },
+      {
+        "word": "factory",
+        "ipa": "/ˈfæk.tər.i/",
+        "meaning": "A building where goods are made/processed.",
+        "ccq": [
+          "Are things made or processed there?",
+          "Yes."
+        ],
+        "model": "the salmon factory closed"
+      }
+    ],
+    "later": [
+      {
+        "word": "achieve",
+        "ipa": "/əˈtʃiːv/",
+        "meaning": "Succeed in reaching a goal.",
+        "ccq": [
+          "Reach a goal successfully?",
+          "Yes."
+        ]
+      },
+      {
+        "word": "respect",
+        "ipa": "/rɪˈspekt/",
+        "meaning": "Treat someone/something with care and consideration.",
+        "ccq": [
+          "Treat it carelessly?",
+          "No."
+        ]
+      }
+    ],
+    "schoolChunks": [
+      "come first in a test",
+      "go to secondary school",
+      "have PE lessons",
+      "have the playground all to himself",
+      "get on with people of different ages"
+    ],
+    "pronunciation": {
+      "models": [
+        "a reMOTE ISland",
+        "He has NO ONE to PLAY with.",
+        "One adVANtage is…",
+        "I think TEAMwork is important because…"
+      ],
+      "drill": "Listen→echo shortchunk→backchain longerphrase→substitute source-valid content. First meaning, then intelligible stress; not accent imitation."
+    },
+    "form": "School nouns countability: a classroom, an art room, a library; subjects Maths/English/Science/Art/PE have no compulsory article in studiesMaths. should+base in school-offers. because+clause in reasons.",
+    "noticing": "Source: Aron has been…the only boy…for two months; …the only student since September. Minimal contextual meaningcheck; no fullgrammar lesson until U02-L02.",
+    "errors": "Only respond to observed patterns; likely reference includes onlychildvs onlystudent, lonelyvsalone, islearnvsislearning, shouldtooffer vs shouldoffer. Do not prefill these as Natasha's output."
+  },
+  "homework": {
+    "readingQuestions": [
+      "What do we learn about the Out Skerries Islands from the text?",
+      "Why is Aron the only child at the school?",
+      "Why do some people complain about Aron’s education?",
+      "How has the island changed over the last ten years?"
+    ],
+    "schoolLifePhrases": [
+      "come first in a test",
+      "go to secondary school",
+      "have PE lessons",
+      "play in the playground",
+      "get on with people"
+    ],
+    "source": "Correctedprogramme, not TBoptionalhomework."
+  },
+  "acceptance": [
+    "All9sourceexercises; all4MCQ/all16options; all6valuesstatements; allprintedexamples preserved.",
+    "Full7paragrapharticle correctorder, paragraph4nottruncatedatcolumnbreak.",
+    "CReading firstattempt before evidence/keyhighlight.",
+    "No inference/opinionautomarking as objectivelywrong.",
+    "No current2026biographyassertions basedon textbook.",
+    "No fullfor/sinceteaching ahead ofU02L02.",
+    "50mincore; optionalvideo excludedunless verifiedandtimeadjusted."
+  ],
+  "implementedRoute": [
+    {
+      "screen": "school-photos",
+      "time": "0–4 min",
+      "source": "SB p.20 · ex.1",
+      "action": "Look at the four original photos. Compare with your school."
+    },
+    {
+      "screen": "school-offers",
+      "time": "4–7 min",
+      "source": "SB p.20 · ex.2",
+      "action": "Write a short list, then compare with your teacher."
+    },
+    {
+      "screen": "predict",
+      "time": "7–9 min",
+      "source": "SB p.20 · ex.3 prediction",
+      "action": "Look at the title and photo. Predict before you read."
+    },
+    {
+      "screen": "gist",
+      "time": "9–12 min",
+      "source": "SB p.20 · ex.3 first reading",
+      "action": "Read quickly to check your prediction."
+    },
+    {
+      "screen": "blocking",
+      "time": "12–15 min",
+      "source": "TB T20 · blocking vocabulary for ex.4",
+      "action": "Try the meaning from context. Clarify only what blocks reading."
+    },
+    {
+      "screen": "detail",
+      "time": "15–23 min",
+      "source": "SB p.20 · ex.4 · original 2.01",
+      "action": "Choose A–D. Then select a paragraph as evidence."
+    },
+    {
+      "screen": "notice",
+      "time": "23–26 min",
+      "source": "SB p.21 article · contextual noticing only",
+      "action": "Notice what the words tell us. No new rule to memorise yet."
+    },
+    {
+      "screen": "questions",
+      "time": "26–29 min",
+      "source": "SB p.20 · ex.5",
+      "action": "Write three questions. Use or change an example if needed."
+    },
+    {
+      "screen": "aron-role",
+      "time": "29–34 min",
+      "source": "SB p.20 · ex.6",
+      "action": "Take turns with your teacher. Use your three questions."
+    },
+    {
+      "screen": "values",
+      "time": "34–38 min",
+      "source": "SB p.21 · ex.7",
+      "action": "Read all six statements. Tick your ideas; explain one or two."
+    },
+    {
+      "screen": "compare",
+      "time": "38–41 min",
+      "source": "SB p.21 · ex.8",
+      "action": "Choose an idea and ask your teacher “Why?”."
+    },
+    {
+      "screen": "discussion",
+      "time": "41–44 min",
+      "source": "SB p.21 · ex.9 + programme final task",
+      "action": "Discuss both original book questions with your teacher."
+    },
+    {
+      "screen": "school-comparison",
+      "time": "44–47 min",
+      "source": "Programme U02-L01 final task; teacher-authored supported transfer",
+      "action": "Choose two advantages and two disadvantages. Agree your advice."
+    },
+    {
+      "screen": "feedback-exit",
+      "time": "47–49 min",
+      "source": "Programme content and accuracy feedback",
+      "action": "Share your advice. Improve one actual sentence."
+    },
+    {
+      "screen": "exit",
+      "time": "49–50 min",
+      "source": "Programme U02-L01 homework",
+      "action": "Say one thing you learned and choose a practice goal."
+    }
+  ],
+  "implementedTiming": "4+3+2+3+3+8+3+3+5+4+3+3+3+2+1 = 50 minutes",
+  "implementationNote": "Source proposal preserved; implemented routes above include final parent integration. R01 uses eight familiar picture probes instead of four definition probes. U02-L01 separates source ex.9 from the additional supported school comparison."
+}

@@ -1,0 +1,23 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "mode": "generation, opaque background",
+  "assets": [
+    {
+      "file": "cast.png",
+      "prompt": "Use case: illustration-story. Asset: one wide character roster illustration for an English learning quest for a 14-year-old, polished colourful hand-painted adventure game style, appealing to teens, lively but not childish. Four clearly separated equal-width vertical panels in one single horizontal image, each a waist-up portrait on a distinct softly textured plain pastel background. Left to right: Mia, a friendly teenage girl with warm brown skin, short curly dark hair, coral hoodie and camera; Leo, a teenage boy with light skin, wavy brown hair, teal jacket holding a small musical keyboard; Ben, a teenage boy with East Asian features, neat black hair, golden yellow sweatshirt, holding a tray with a cupcake; Nova, a confident teenage girl with light olive skin, long dark braid, purple jacket holding a sketchbook. Each character is centered entirely inside their own quarter of the canvas, no character crosses panels. Friendly natural expressions, distinct silhouettes, consistent attractive editorial game artwork. No writing, no lettering, no logos, no borders. Wide 4:1 composition."
+    },
+    {
+      "file": "island.png",
+      "prompt": "Use case: illustration-story. Asset: wide illustrated island quest map for a teenage English learning game. A delightful small floating island festival village viewed from above at a readable isometric angle, with a bakery with giant cupcake sign (no letters), colourful music stage, artist studio with paintbrush symbol, a little airport and small aeroplane, an explorer hill with lookout and treasure chest, a cosy festival plaza with bunting and lanterns. Clear winding golden path connects six distinct places, turquoise sea, coral, teal, violet and sunny yellow accents, soft handpainted adventure game style, crisp inviting whimsical detail, sophisticated enough for a 14 year old, beautiful afternoon lighting, very wide landscape, no text, no labels, no writing, no UI, no logos."
+    },
+    {
+      "file": "party.png",
+      "prompt": "Use case: illustration-story. Asset: wide scene for English grammar just already yet. Four friendly teenage friends preparing a small island festival at a colourful village plaza. Curly-haired brown-skinned girl in coral hoodie placing a finished stack of invitations on table; East Asian boy in yellow sweatshirt proudly putting a freshly baked cake on the table with a little visible steam; brown-haired boy in teal jacket setting up a music keyboard; braided girl in purple jacket beside a bare unfinished decoration arch, holding rolled bunting that is not yet hung. Make the cake and invitations and unfinished arch visually obvious. Inviting sunny bright colours, handpainted polished teen adventure game style, believable anatomy, warm camaraderie, wide landscape composition, no text no writing no logos."
+    },
+    {
+      "file": "activities.png",
+      "prompt": "Use case: illustration-story. One single four-panel action-card atlas for a teen English learning adventure game. Exactly four equal width vertical panels side by side with crisp separation. Each panel is a separate rich scene, no overlap across panels. LEFT: smiling East Asian teenage boy with black hair and yellow sweatshirt proudly finishing a cake in a bakery. SECOND: a light-skinned teen boy with wavy brown hair and teal jacket playing a piano on a small music stage. THIRD: a teenage girl with curly dark hair, warm brown skin and coral hoodie sitting safely inside an aeroplane window seat, blue sky and clouds through the window. FOURTH: an olive-skinned teenage girl with dark braid and violet jacket painting a portrait at an easel, clear colourful paint marks on her hands. Polished detailed hand-painted teen adventure game illustration, warm confident expressions, vivid coral teal yellow purple colours, appealing not childish. Each main action fully visible within its own quarter. Wide landscape atlas, no text, no letters, no captions, no logos."
+    }
+  ],
+  "usage_note": "Original fictional educational illustrations. Action scenes illustrate activities; passport facts, not the artwork, determine game answers. Atlases displayed with CSS backgrounds without editing source PNGs."
+}

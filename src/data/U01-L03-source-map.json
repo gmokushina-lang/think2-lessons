@@ -1,0 +1,362 @@
+{
+  "lesson_id": "U01-L03",
+  "title": "The human moles: Los Topos",
+  "source_programme": {
+    "json": "source-materials/Think2_110_lessons.original.json · U01-L03",
+    "xlsx": "source-materials/TeachingJoy_Think2_OGE2028_110_Lessons_CORRECTED.xlsx · 110 уроков · row 6",
+    "rows_agree": true,
+    "can_do": "Find evidence in an article and distinguish dated events from experience",
+    "skill": "Reading + grammar",
+    "vocabulary": "collocations: make/do/get/lose/take/form",
+    "grammar": "Present Perfect vs Past Simple",
+    "celtastages": "Context → Test/notice → Guided discovery (MFP) → Controlled practice → Freer speaking → Feedback",
+    "final_task": "Retell two Los Topos achievements using both tenses",
+    "homework": "6 contextual tense items; 5 collocations",
+    "oge_bridge": "Reading 13–19: evidence-based detail; Grammar 20–28",
+    "minutes": 50
+  },
+  "primary_sources": {
+    "SB": "Supplied Think 2 Second Edition British Student’s Book, printed pp.16–17 (PDF pages 16–17)",
+    "TB": "Supplied Teacher’s Book T16–T17 (PDF pages 30–31)",
+    "audio": "Supplied Thk2e_BE_L2_SB_Unit_1_p16_t04.mp3 → public/assets/lessons/U01-L03/track-1-04.mp3",
+    "images": "Parent extracts original mole and two rescue photographs to public/assets/lessons/U01-L03/book/"
+  },
+  "scope": {
+    "included_exercises": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "deferred": [
+      {
+        "page": 17,
+        "exercise": 10,
+        "target_lesson": "U01-L05",
+        "reason": "Original programme explicitly assigns Someone I admire: short writing and SB p17 writing homework to U01-L05."
+      }
+    ],
+    "extensions": [
+      "Minimal retelling preparation",
+      "Programme final retelling of two achievements",
+      "Delayed feedback on actual learner language",
+      "Programme six-tense/five-collocation homework"
+    ],
+    "not_added": [
+      "Replacement quest",
+      "Invented listening dialogue",
+      "Synthetic audio",
+      "Mandatory personal disclosure",
+      "Official FIPI task claims"
+    ]
+  },
+  "coverage": [
+    {
+      "page": 16,
+      "exercise": 1,
+      "items": [
+        1,
+        2,
+        3
+      ],
+      "screen": "mole",
+      "kind": "leadin",
+      "time": "0–2 min",
+      "original_instruction": "What animal is this? How would you describe it? What special characteristics does it have? Discuss with a partner.",
+      "source_key": "TB T16: a mole; descriptions open.",
+      "interaction": "Select/mark an animal feature, then describe it and answer all three original prompts.",
+      "teaching_stage": "Context and activation; article and later answers hidden."
+    },
+    {
+      "page": 16,
+      "exercise": 2,
+      "items": [
+        1,
+        2,
+        3
+      ],
+      "screen": "predict",
+      "kind": "predict",
+      "time": "2–4 min",
+      "original_instruction": "Work in pairs. Look at the photos and discuss the questions.",
+      "source_key": "TB T16: students’ own answers.",
+      "interaction": "Select one original rescue photograph, mark a clue and record/say a tentative prediction for every source question.",
+      "teaching_stage": "Prediction; predictions not graded as reading facts."
+    },
+    {
+      "page": 16,
+      "exercise": 3,
+      "items": [
+        1,
+        2,
+        3
+      ],
+      "screen": "gist",
+      "kind": "gist",
+      "time": "4–7 min",
+      "original_instruction": "Read the article quickly. Name …",
+      "source_key": {
+        "1": "1985",
+        "2": "Any three of Mexico, Nepal, Haiti, the Philippines, the United States, Indonesia",
+        "3": "None of them"
+      },
+      "interaction": "Mark source evidence and enter three facts; country answer requires any three, not all six.",
+      "teaching_stage": "Quick first reading for the source-specified information, without audio or full transcript reveal."
+    },
+    {
+      "page": 16,
+      "exercise": 4,
+      "items": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "screen": "detail",
+      "kind": "detail",
+      "time": "7–14 min",
+      "original_instruction": "Read and listen to the article again and answer the questions.",
+      "track": "1.04",
+      "source_key": {
+        "1": "Mexico / Mexico City",
+        "2": "In 2001, after the attack on the World Trade Center",
+        "3": "It was the most difficult work they had ever done",
+        "4": "Only when local governments and rescue groups cannot manage alone",
+        "5": "Courses for people who want to become rescue workers"
+      },
+      "interaction": "Each original question paired with full original article, real audio, selectable evidence and an oral/typed answer.",
+      "teaching_stage": "Detailed reading/listening and evidence; source key teacher-only."
+    },
+    {
+      "page": 17,
+      "exercise": 5,
+      "items": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "screen": "notice",
+      "kind": "notice",
+      "time": "14–18 min",
+      "original_instruction": "Look at the article on page 16 again. Which of the following events do we know happened at a specific point in time? Then complete the rules.",
+      "source_key": "TB T17: events 1 and 3.",
+      "interaction": "Classify the four original events by known finished time and select the relevant article evidence.",
+      "teaching_stage": "Diagnostic attempt/noticing before the rule."
+    },
+    {
+      "page": 17,
+      "exercise": 5,
+      "items": [
+        5,
+        6
+      ],
+      "screen": "rules",
+      "kind": "rules",
+      "time": "18–22 min",
+      "source_key": {
+        "5": "past simple",
+        "6": "present perfect"
+      },
+      "interaction": "Complete the exact two rules and annotate forms in two original article models.",
+      "teaching_stage": "Guided meaning/form/pronunciation clarification; keep “often” in rule 6."
+    },
+    {
+      "page": 17,
+      "exercise": 6,
+      "example": 0,
+      "example_sentences": 2,
+      "items": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "assessed_sentences": 10,
+      "physical_gaps": 12,
+      "screen": "tense-practice",
+      "kind": "tensePractice",
+      "time": "22–29 min",
+      "original_instruction": "Complete the pairs of sentences. Use the past simple and the present perfect form of the verbs.",
+      "source_key": {
+        "0": {
+          "a": "have visited",
+          "b": "visited"
+        },
+        "1": {
+          "a": [
+            "has",
+            "won"
+          ],
+          "b": "won"
+        },
+        "2": {
+          "a": "has met",
+          "b": "met"
+        },
+        "3": {
+          "a": "recorded",
+          "b": "have recorded"
+        },
+        "4": {
+          "a": "lived",
+          "b": "have lived"
+        },
+        "5": {
+          "a": [
+            "has",
+            "signed"
+          ],
+          "b": "signed"
+        }
+      },
+      "interaction": "Retain example 0 separately; show both a/b members together on each of five verb subpages; mark a context clue and produce each original verb gap.",
+      "teaching_stage": "Controlled practice followed by comparison of time meaning; no permanent conversion to MCQ."
+    },
+    {
+      "page": 17,
+      "exercise": 7,
+      "items": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "alternatives_per_item": 3,
+      "correct_per_item": 2,
+      "screen": "collocations",
+      "kind": "collocations",
+      "time": "29–34 min",
+      "original_instruction": "For each collocation, choose the two correct answers.",
+      "source_key": {
+        "1": [
+          "b",
+          "c"
+        ],
+        "2": [
+          "a",
+          "c"
+        ],
+        "3": [
+          "b",
+          "c"
+        ],
+        "4": [
+          "a",
+          "c"
+        ],
+        "5": [
+          "a",
+          "c"
+        ],
+        "6": [
+          "a",
+          "b"
+        ]
+      },
+      "interaction": "Select/place exactly two of the three unchanged a/b/c complements; say both complete chunks; retain the unused complement for ex8.",
+      "teaching_stage": "Collocation retrieval and selective MFP."
+    },
+    {
+      "page": 17,
+      "exercise": 8,
+      "items": [
+        "homework",
+        "a good time",
+        "a bad day",
+        "an idea",
+        "a house",
+        "a lesson"
+      ],
+      "screen": "leftovers",
+      "kind": "leftovers",
+      "time": "34–37 min",
+      "original_instruction": "What verbs can go before the six words you didn’t choose in Exercise 7? Think of at least one verb for each word.",
+      "source_key": "TB T17: HAVE can go before all six. The task also permits other natural verbs.",
+      "interaction": "Retrieve or place at least one natural verb before each of the six exact leftovers, then say its full chunk.",
+      "teaching_stage": "Retrieval/extension of source collocation set, not a new noun list."
+    },
+    {
+      "page": 17,
+      "exercise": 9,
+      "screen": "interview",
+      "kind": "interview",
+      "time": "37–42 min",
+      "original_instruction": "Talk to other people in the class. Ask and answer questions and complete the table.",
+      "table_heading": "Find someone who has …",
+      "columns": [
+        "Who?",
+        "Details"
+      ],
+      "rows": [
+        "made a big mistake.",
+        "done some chores at home this week.",
+        "got a job.",
+        "lost something important.",
+        "taken a big risk.",
+        "formed a group."
+      ],
+      "original_prompts": [
+        "Have you ever … ?",
+        "What happened?",
+        "Who did you ask?",
+        "What was the risk?",
+        "What did you lose?"
+      ],
+      "source_key": "Open interview records; no predetermined personal answers.",
+      "interaction": "Learner forms an experience question, listens to the partner, selects/asks a relevant past-detail follow-up, then records who/details for all six topics.",
+      "teaching_stage": "Freer personalised communication; teacher as partner for one-to-one, optional explicit fictional role and pass.",
+      "current_user_adaptation": "Character stories for one-to-one matching and evidence explanation; see user_adaptations."
+    }
+  ],
+  "programme_extensions": [
+    {
+      "screen": "retell-plan",
+      "time": "42–43 min",
+      "purpose": "Select two source achievements and keyword evidence; no model monologue."
+    },
+    {
+      "screen": "retell",
+      "time": "43–47 min",
+      "purpose": "Retell two source-supported achievements using both tenses, followed by one natural question."
+    },
+    {
+      "screen": "feedback",
+      "time": "47–49 min",
+      "purpose": "Repair actual learner language; no fabricated errors presented as Natasha’s."
+    },
+    {
+      "screen": "exit",
+      "time": "49–50 min",
+      "purpose": "One dated event and one achievement; six contextual tense items and five collocations as assigned homework."
+    }
+  ],
+  "methodological_notes": [
+    "Preserve ex9’s “this week” and use the natural Have you done … this week? rather than forcing ever into the question.",
+    "Present the article’s dates and statistics as the source account, not newly verified present-day claims.",
+    "The first reading ex3 is quick fact-finding, not a different invented gist question.",
+    "Example 0 in ex6 is visible learning support and not an assessed item.",
+    "Ex8 is open to more than one natural collocation; HAVE is a valid common solution, not the only accepted verb.",
+    "The 50-minute target assumes prior L01/L02 work. Use selective MFP checks; record any necessary carry-over explicitly without silently deleting items."
+  ],
+  "status": "Source content and keys prepared; parent owns media asset verification, renderer integration, interaction checks and browser QA.",
+  "user_adaptations": [
+    {
+      "date": "2026-11-21",
+      "exercise": 9,
+      "request": "Individual lesson: create fictional characters with two or three story sentences, match them to the source phrases and explain why.",
+      "preserved": "All six original target phrases and their order. Existing unrelated lesson progress and original notes remain in storage.",
+      "added": "Six fictional three-sentence stories; three candidate character cards for each phrase; learner-selected evidence and oral explanation stems.",
+      "answer_source": "Teaching & Joy authored fictional stories, not Teacher’s Book factual answers."
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "lesson_id": "U01-L05",
+  "title": "Someone I admire: short writing",
+  "source_programme": {
+    "json": "source-materials/Think2_110_lessons.original.json · U01-L05",
+    "xlsx": "source-materials/TeachingJoy_Think2_OGE2028_110_Lessons_CORRECTED.xlsx · 110 уроков · row 8",
+    "rows_agree": true,
+    "can_do": "Write a coherent short description of someone admired using evidence",
+    "vocabulary": "personality collocations; recognising good work",
+    "grammar": "Present Perfect vs Past Simple (recycling)",
+    "skill": "Writing + speaking",
+    "celtastages": "Context → Model/noticing → Planning → Draft → Peer/teacher criteria check → Revision",
+    "oge_bridge": "Writing 35: coherence and giving reasons (not an OGE email)",
+    "final_task": "Share and improve a short text about an inspiring person",
+    "homework": "SB p17 writing task; self-check tense choice and adjectives",
+    "minutes": 50
+  },
+  "primary_sources": {
+    "SB": "Supplied British Think 2 Second Edition Student’s Book pp17,19",
+    "TB": "Teacher’s Book T17,T19 (PDF31,33)",
+    "visual_verification": "SB19 qa/next-source-019.png inspected: video tasks, poster callout, two complete posts, four personal-plan questions, speaking task and three tips.",
+    "video": "Supplied Thk2e_BrE_L2_Unit_1_Vlog.mp4; root confirmed Anna/room corresponds to source video03 and copied to public/assets/lessons/U01-L05/video-03.mp4"
+  },
+  "scope": {
+    "included": [
+      {
+        "page": 17,
+        "exercise": 10
+      },
+      {
+        "page": 19,
+        "exercises": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "also": [
+          "Introduction",
+          "Complete Local Heroes poster",
+          "Complete Julia and Milo posts",
+          "All three source tips"
+        ]
+      }
+    ],
+    "not_repeated": [
+      {
+        "page": 17,
+        "exercises": [
+          5,
+          6,
+          7,
+          8,
+          9
+        ],
+        "assigned_to": "U01-L03",
+        "reason": "Grammar/collocation/interview lesson; writing ex10 was deliberately deferred to L05."
+      }
+    ],
+    "extensions": [
+      "Model noticing using original posts and tips",
+      "Relevant language recycling/MFP",
+      "Separate first draft and revision",
+      "Teacher criteria check",
+      "Reflection"
+    ],
+    "not_added": [
+      "Synthetic audio",
+      "Invented model biography",
+      "A compulsory OGE email format",
+      "A new fixed source word count",
+      "Forced private family information"
+    ]
+  },
+  "coverage": [
+    {
+      "page": 19,
+      "exercise": "Introduction",
+      "screen": "recognise",
+      "kind": "prompt",
+      "time": "0–3 min",
+      "items": "Complete two-sentence source introduction",
+      "key": "Notice and acknowledge/appreciate useful contributions.",
+      "interaction": "Interpret purpose orally/in optional keywords; no compulsory personal account."
+    },
+    {
+      "page": 19,
+      "exercise": 1,
+      "screen": "video-words",
+      "kind": "prompt",
+      "time": "3–6 min",
+      "instruction": "Watch the video. What two small but important words does Anna talk about?",
+      "media": "video03",
+      "key": "Thank you",
+      "key_source": "TB T19",
+      "interaction": "Watch, attempt original answer, then teacher reveal."
+    },
+    {
+      "page": 19,
+      "exercise": 2,
+      "screen": "video-people",
+      "kind": "match",
+      "time": "6–10 min",
+      "instruction": "Watch again and match the people with what they do.",
+      "people": [
+        "Anna’s mum",
+        "Anna’s dad",
+        "Mr Ward",
+        "Dave"
+      ],
+      "options": {
+        "a": "teaches Maths",
+        "b": "plays for free at parties",
+        "c": "listens well",
+        "d": "makes breakfast in bed for Anna"
+      },
+      "key": {
+        "1": "c",
+        "2": "d",
+        "3": "a",
+        "4": "b"
+      },
+      "key_source": "TB T19",
+      "interaction": "Match same source people/actions with original option order; replay video and identify a clue."
+    },
+    {
+      "page": 19,
+      "exercise": 3,
+      "screen": "local-heroes-poster",
+      "kind": "read",
+      "time": "10–13 min",
+      "instruction": "Look at this poster. What does Quickshop supermarket want people to do?",
+      "preserved": [
+        "LOCAL HEROES! heading",
+        "Three examples: hospital teen, school neighbour, litter-picking friend",
+        "100th birthday and special-award paragraph",
+        "Local Heroes are everywhere – we just need your help to find them!"
+      ],
+      "key": "TB T19: It wants to give a special award to a community hero.",
+      "accepted_interpretation": "It asks people to help find/nominate Local Heroes.",
+      "interaction": "Read whole poster, state purpose, select supporting original words."
+    },
+    {
+      "page": 19,
+      "exercise": 4,
+      "screen": "nomination-posts",
+      "kind": "read",
+      "time": "13–19 min",
+      "instruction": "Read these posts on the Quickshop website. Who do Julia and Milo think should win the award? Why? Discuss in pairs.",
+      "complete_posts": [
+        "Julia’s uncle: organising practice, teaching football, driving to matches, encouragement, washing shirts",
+        "Milo’s Mrs Wilkins: lollipop lady, daily safe crossing, his mum’s childhood, all weather"
+      ],
+      "key": {
+        "Julia": "Her uncle — he does everything at football practice.",
+        "Milo": "Mrs Wilkins — she has helped children cross the road for a very long time."
+      },
+      "interaction": "Identify nominee and concrete supporting action in both original posts; open reasons remain open."
+    },
+    {
+      "page": 19,
+      "exercise": "Tips",
+      "screen": "language-for-evidence",
+      "kind": "prompt",
+      "time": "19–24 min",
+      "tips": [
+        "Make a list of all the places you go to. Think of someone special who helps to run this place.",
+        "It’s nice to explain how the person helped you – ‘Because of you, I can …’.",
+        "Sometimes simply saying thank you with a smile is enough."
+      ],
+      "interaction": "Connect source action to a quality and practise a short appreciation phrase; no supplied full paragraph."
+    },
+    {
+      "page": 17,
+      "exercise": 10,
+      "screens": [
+        "writing-brief",
+        "draft",
+        "criteria-check",
+        "revise",
+        "exit"
+      ],
+      "times": [
+        "24–26 min",
+        "33–41 min",
+        "41–45 min",
+        "45–49 min",
+        "49–50 min"
+      ],
+      "title": "Someone you admire",
+      "instruction": "Write a short passage about someone you have admired for some time. Include:",
+      "bullets": [
+        "how long you have known (about) them.",
+        "what you admire about them."
+      ],
+      "key": "Open passage; TB T17 recommends notes before writing.",
+      "interaction": "Choose a comfortable person, plan, independently draft, check source requirements/evidence, keep first draft and make a purposeful revision.",
+      "not_imposed": [
+        "Exact book word count",
+        "Email format",
+        "Completed model text"
+      ]
+    },
+    {
+      "page": 19,
+      "exercise": 5,
+      "screen": "hero-plan",
+      "kind": "plan",
+      "time": "26–30 min",
+      "instruction": "Think of somebody you know who should win a Local Hero award.",
+      "questions": [
+        "What do they do?",
+        "Why do they do it?",
+        "Is an award a good way to say thank you?",
+        "Can you think of another way to say thank you?"
+      ],
+      "interaction": "Keep all four source questions; use keyword notes plus the two original p17 writing requirements.",
+      "key": "Personal/open answers; careful opinion allowed for unknown motives."
+    },
+    {
+      "page": 19,
+      "exercise": 6,
+      "screen": "share-hero",
+      "kind": "speak",
+      "time": "30–33 min",
+      "instruction": "Tell the rest of your class about your Local Hero.",
+      "interaction": "Teacher is audience in individual class; learner uses own notes and gives action/evidence, then answers a natural follow-up.",
+      "key": "Open fluency response; no compulsory new duration."
+    }
+  ],
+  "methodological_notes": [
+    "Original introduction explicitly mentions thank you, so ex1 is low-pressure video focus rather than a falsely hidden answer.",
+    "Posts model evidence and organisation; do not invent how long Julia/Milo has known the nominee.",
+    "Known (about) allows a person not personally met.",
+    "The programme writing aim controls pacing. Preserve source tasks; if extra writing support requires carry-over, identify unfinished work explicitly.",
+    "Homework finalises SB17ex10 and self-checks tenses/adjectives, not an unrequested replacement family interview.",
+    "Parent owns integration, draft-transfer verification, media checks and browser QA."
+  ],
+  "review_2026_12_01": {
+    "logic": "D Writing; original tasks retained; text and task item synchronised; visible language support; complete model post per item",
+    "timings": [
+      "0–2 context",
+      "2–5 video gist",
+      "5–9 video detail",
+      "9–11 poster",
+      "11–17 model posts",
+      "17–22 selective language",
+      "22–24 writing brief",
+      "24–28 plan",
+      "28–31 oral rehearsal",
+      "31–41 draft",
+      "41–45 feedback",
+      "45–49 revise",
+      "49–50 exit"
+    ],
+    "scope": "MFP bank reference only, clarify one or two relevant gaps; distinguish p19 known-person Local Hero from p17 known-about option",
+    "googleDoc": "https://docs.google.com/document/d/11rzXl5Gkm3w2QAd-nDS3gilQt0JR7rRqttpk8vm8B7o"
+  },
+  "visual_lead_in": {
+    "screen": "recognise",
+    "minutes": "0–2",
+    "asset": "public/assets/lessons/U01-L05/helpful-actions-v1.png",
+    "purpose": "Point, choose a helpful action, say a supported thank-you line; then read the complete original introduction.",
+    "source_status": "Teacher-authored illustrations; original introduction retained in disclosure; not substituted video people.",
+    "checked": "Three choices render; selecting B produces She is kind / Thank you for carrying my bags. Desktop 1366x768 fits; no console errors."
+  },
+  "stage_visuals": {
+    "coverage": "All 13 screens have original video/poster or meaningful illustrated cues.",
+    "reading": "Original poster; teacher-authored coach/crossing-guard interpretations follow their respective source posts. Source text remains evidence.",
+    "writing": "Plan, share, draft, review, revise and exit cues; no changes to source task or timing.",
+    "assets": [
+      "public/assets/lessons/U01-L05/reading-heroes-v1.png",
+      "public/assets/lessons/U01-L05/writing-process-v1.png"
+    ],
+    "checks": "All paths exist; 12 navigations tested; no horizontal overflow at 1366x768; JavaScript syntax and browser console clear. Writing support moved into side cue to remain visible."
+  }
+}

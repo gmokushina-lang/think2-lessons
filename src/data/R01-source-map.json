@@ -1,0 +1,450 @@
+{
+  "id": "R01",
+  "title": "Progress check 1: people & speaking",
+  "minutes": 50,
+  "framework": "School adaptation: formative assessment → actual error analysis → targeted repair → transfer. Do not label B Test–Teach–Test unless independent baseline and fresh reassessment are both implemented.",
+  "programme": {
+    "sequence": 7,
+    "spreadsheetRow": 10,
+    "canDo": "Measure baseline speaking accuracy and fluency",
+    "vocabulary": "personality; achievements",
+    "grammar": "Present Perfect vs Past Simple",
+    "finalTask": "Two recordings: interview + 4-point talk",
+    "homework": "Correct 5 recurring errors; rerecord",
+    "bridge": "Speaking2+Speaking3(short), teacher-authored adaptations, no official OGE score."
+  },
+  "sources": {
+    "scope": "Teacher-authored check drawing on already taught SB12–19. No Test Yourself exists at this point.",
+    "mapping": [
+      [
+        "SB13 ex7–10",
+        "Personality retrieval, evidence for qualities, person description; no verbatim new-book test claim."
+      ],
+      [
+        "SB17 ex5–9",
+        "PP/PastSimple time distinctions and achievements; original exercises not repeated wholesale."
+      ],
+      [
+        "SB18 KeyLanguage",
+        "Optional encouragement only after baseline if supportive, not a required monologue component."
+      ],
+      [
+        "U01-L06",
+        "Previous project is familiar input; current results measure this learner's performance, not an unseen standardised baseline."
+      ]
+    ]
+  },
+  "baselinePolicy": [
+    "Independent first attempts precede word banks, grammar explanations, exemplar talk or error feedback.",
+    "A recording is evidence only with learner/teacher-chosen recording method; do not activate microphone automatically or require in-browser capture.",
+    "Offer the normal external recording channel; if no recording is made, save teacher observation/transcript notes and mark evidence as observed, not recorded.",
+    "Freeze baseline before displaying repair suggestions; preserve original and improved attempts separately.",
+    "Allow passing on private information; an explicitly fictional/source person is valid. No invented facts or errors attributed to Natasha."
+  ],
+  "diagnostics": {
+    "adjectives": [
+      {
+        "definition": "is usually happy",
+        "answer": "cheerful"
+      },
+      {
+        "definition": "has very original ideas",
+        "answer": "creative"
+      },
+      {
+        "definition": "looks for the good in all situations",
+        "answer": "positive"
+      },
+      {
+        "definition": "doesn't get scared easily",
+        "answer": "brave",
+        "note": "Acts despite fear; not a claim that brave people never feel afraid."
+      }
+    ],
+    "tense": [
+      {
+        "text": "I ___ her at a school concert last year. (meet)",
+        "answer": "met"
+      },
+      {
+        "text": "She ___ three songs so far. (write)",
+        "answer": "has written"
+      },
+      {
+        "text": "___ you ever ___ a competition? (enter)",
+        "answer": "Have; entered"
+      },
+      {
+        "text": "He ___ a prize yesterday. (not win)",
+        "answer": "didn't win"
+      }
+    ],
+    "status": "All teacher-authored retrieval probes, not new original textbook questions."
+  },
+  "interview": {
+    "questions": [
+      "Who is somebody you admire, and why?",
+      "What has this person done that you find impressive?",
+      "Can you tell me about one particular time they did something useful or difficult?",
+      "What would you like to learn from this person?"
+    ],
+    "conditionalFollowUp": "When did that happen? Ask only when the learner has introduced an event and knows its time; don't invent a date to force Past Simple.",
+    "time": "About2–3minutes for responses plus task-setting/capture within6minute stage.",
+    "keys": "Open appropriate content. Use PP/PastSimple according to meaning; not every response requires both tenses."
+  },
+  "monologue": {
+    "points": [
+      "Who the person is and how you know or know about them.",
+      "Their qualities, with a specific example.",
+      "An achievement or action and its effect on others.",
+      "Why you admire them and what you can learn."
+    ],
+    "time": "60–90seconds is a familiar Unit1 target, not an official OGE timing assertion.",
+    "planning": "3minutes, keywords only; headings allowed, completed stems and previous fullscript hidden."
+  },
+  "rubric": [
+    {
+      "criterion": "Communicative content",
+      "evidence": "Four prompts addressed; person and reasons understandable."
+    },
+    {
+      "criterion": "Examples",
+      "evidence": "Actions support qualities rather than an adjective-only list."
+    },
+    {
+      "criterion": "Interaction",
+      "evidence": "Relevant interview answers; clarification request acceptable."
+    },
+    {
+      "criterion": "Fluency/independence",
+      "evidence": "Linked speech and manageable pauses; note actual prompting/fulltext dependence."
+    },
+    {
+      "criterion": "Language",
+      "evidence": "Intelligible adjective/collocation use; experience vs finished event appropriately distinguished."
+    }
+  ],
+  "stages": [
+    {
+      "id": "contract",
+      "time": "0–2",
+      "aim": "Establish a calm formative purpose and capture method.",
+      "say": "First, show me what you can already do. I will not correct you during the first tasks. Afterwards we will choose what to practise.",
+      "procedure": "Explain that this is teacher-made progress evidence, not a high-stakes exam. Choose real/source/fictional person and optional external recording method before starting.",
+      "icq": [
+        [
+          "Will I teach the answers before your first attempt?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "retrieval",
+      "time": "2–6",
+      "aim": "Collect independent personality retrieval.",
+      "say": "Read each meaning and say or write the word. Try without the word bank first.",
+      "procedure": "Four teacher-authored probes; keep keys hidden. Record independent/afterhint/notyet separately. Do not clarify meanings or drill until baseline ends.",
+      "icq": [
+        [
+          "Can you leave an item and return?",
+          "Yes."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "tense-baseline",
+      "time": "6–10",
+      "aim": "Collect independent verb choices.",
+      "say": "Complete the sentences. Use the time clues; I will listen to your explanation after your attempt.",
+      "procedure": "Four probes. No colouring of time clues or rule before attempt. Save original form; do not overwrite with corrected answers.",
+      "icq": [
+        [
+          "Will you see the rule first?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "interview",
+      "time": "10–16",
+      "aim": "Capture interview evidence.",
+      "say": "Answer my questions in your own words. You may ask me to repeat a question.",
+      "procedure": "Ask four questions one at a time; reasonable wait time; no corrective interruption. Capture recordingA externally if chosen or teacher observations. A content-neutral repeat is not a teaching hint.",
+      "icq": [
+        [
+          "Can you ask me to repeat?",
+          "Yes."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "plan",
+      "time": "16–19",
+      "aim": "Prepare comparable monologue evidence without a supplied script.",
+      "say": "Make short notes under the four points. Use keywords, not a paragraph.",
+      "procedure": "Allow chosen known person/source/fictional role. Previous full draft and model talk remain closed. Note any help required; no grammar coaching.",
+      "icq": [
+        [
+          "Keywords or full script?",
+          "Keywords."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "talk",
+      "time": "19–24",
+      "aim": "Capture four-point independent talk.",
+      "say": "Speak for about60–90seconds. I will listen without stopping you. Explain why this person matters to you or to your fictional speaker.",
+      "procedure": "RecordingB if chosen. Save notes/observations even if no microphone used. Teacher records actual examples and support use; no errors announced during talk.",
+      "icq": [
+        [
+          "Will I stop every error?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "self-review",
+      "time": "24–27",
+      "aim": "Elicit learner reflection before teacher correction.",
+      "say": "Which part was easiest? Where did you need more time? Show me one phrase you were pleased with.",
+      "procedure": "Keep frozen baseline. Learner selects a strength and an uncertainty from actual performance; cannot retrospectively label a supported answer independent.",
+      "icq": [
+        [
+          "Are we changing the first record?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "error-analysis",
+      "time": "27–32",
+      "aim": "Find a small number of genuine repair priorities.",
+      "say": "Here are some lines I heard. Some may already be correct. What would you keep or change?",
+      "procedure": "Use only actual learner examples, optionally successful ones. Select2–3 patterns by frequency/communicative importance. If there are fewer than five recurring errors, do not manufacture five for homework.",
+      "icq": [
+        [
+          "Are all examples wrong?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "repair",
+      "time": "32–39",
+      "aim": "Clarify observed gaps and practise useful patterns.",
+      "say": "Look at this time clue. Is it a finished past event or experience up to now? Try the improved line, then a different example.",
+      "procedure": "Select MFP below. Meaning→form→short pronunciation model→new accurate example. Do not reteach all Unit1 grammar. Scaffold after baseline freely, recording what helps.",
+      "icq": [
+        [
+          "Must every sentence use both tenses?",
+          "No."
+        ]
+      ],
+      "ccq": [
+        [
+          "Does yesterday name finished past time?",
+          "Yes."
+        ],
+        [
+          "After didn't, help or helped?",
+          "Help."
+        ]
+      ],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "transfer",
+      "time": "39–45",
+      "aim": "Check repair in fresh content.",
+      "say": "Try a new example about the same person or a different person. Use what you have just practised.",
+      "procedure": "Fresh question/event, not simply copying the corrected sentence. Independent first answer then compare with baseline target. This is post-teaching evidence, stored separately. Optional short rerecord segment, not a substitute for required first interview/talk evidence.",
+      "icq": [
+        [
+          "A copy of the corrected sentence, or a fresh example?",
+          "A fresh example."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    },
+    {
+      "id": "reflect-homework",
+      "time": "45–50",
+      "aim": "Summarise evidence and set proportionate programme homework.",
+      "say": "Tell me one thing you can do and one thing to practise. At home, correct the recurring errors we actually found and rerecord.",
+      "procedure": "Homework retains programme wording: correct5recurring errors+rerecord. If fewer than5actualerrors, assign available genuine corrections and clearly labelled teacher practice for remaining slots, or note feweractualpatterns; never claim fabricated errors are learner's. Save personal target and usual return channel.",
+      "icq": [
+        [
+          "Will we invent errors to reach five?",
+          "No."
+        ]
+      ],
+      "ccq": [],
+      "interaction": "Individual attempt, then teacher–learner.",
+      "support": "Allow quiet thinking time and an optional fictional/source role. Point→short phrase→sentence where appropriate. During baseline record any support and do not provide teaching hints.",
+      "challenge": "Ask for a reason or precise example rather than more written work.",
+      "feedback": "Respond to actual content first; record real language for later accuracy work."
+    }
+  ],
+  "mfp": {
+    "meaning": "PP connects experience/results to now without a finished-time specification; PastSimple names finished past events. Adjectives require supporting actions in speaking.",
+    "form": [
+      "have/has+participle; did/didn't+base; adjective not plural; because+clause; for example introduces evidence."
+    ],
+    "ccqs": [
+      [
+        "Can a non-famous person be admirable?",
+        "Yes."
+      ],
+      [
+        "Does 'She has helped many people' itself say exactly when?",
+        "No."
+      ],
+      [
+        "Can we say 'She has won yesterday'?",
+        "No; She won yesterday."
+      ]
+    ],
+    "pronunciation": {
+      "models": [
+        "She has HELPED many PEOPLE.",
+        "She HELPED a neighbour LAST WEEK.",
+        "I adMIRE her because she is BRAVE."
+      ],
+      "drill": "Listen→echo chunk→backchain if needed→change one fact→independent response.",
+      "ipa": [
+        "admire /ədˈmaɪə/",
+        "creative /kriˈeɪ.tɪv/",
+        "talented /ˈtæl.ən.tɪd/",
+        "helped /helpt/",
+        "I've /aɪv/"
+      ]
+    },
+    "repairBank": "Hypothetical teacher reference only, never prefilled as Natasha's errors: braveS→brave; verytalent→verytalented; hasmetin2020→metin2020; didn'thelped→didn'thelp; onlyadjectives→ask for an action.",
+    "success": "A successful repair is used in a fresh utterance after clarification, not merely a clicked correction."
+  },
+  "acceptance": [
+    "Baseline keys/hints closed until original evidence frozen.",
+    "Actual-language collection empty until teacher enters real examples.",
+    "Recording status accurately labelled; no auto microphone.",
+    "Time totals50; rows10/seq7 verified.",
+    "No fake textbook test, official OGE scores or fabricated errors."
+  ],
+  "implementedRoute": [
+    {
+      "screen": "contract",
+      "time": "0–2 min",
+      "source": "Corrected programme R01; teacher-authored formative check",
+      "action": "First try independently. Later we will practise what helps."
+    },
+    {
+      "screen": "baseline-words",
+      "time": "2–6 min",
+      "source": "SB p.13 familiar words; teacher-authored retrieval",
+      "action": "Name the qualities in four pictures. No word bank yet."
+    },
+    {
+      "screen": "baseline-grammar",
+      "time": "6–10 min",
+      "source": "Previously taught SB pp.14–17; teacher-authored diagnostic",
+      "action": "Complete the verb forms independently."
+    },
+    {
+      "screen": "interview",
+      "time": "10–16 min",
+      "source": "Corrected programme R01; adapted interview, not an official exam",
+      "action": "Answer your teacher’s questions. Give a clear detail."
+    },
+    {
+      "screen": "talk-plan",
+      "time": "16–19 min",
+      "source": "Corrected programme R01; familiar project content, independent organisation",
+      "action": "Choose a person and make keywords for the four points."
+    },
+    {
+      "screen": "talk",
+      "time": "19–24 min",
+      "source": "Corrected programme R01; four-point talk",
+      "action": "Speak from keywords. Your listener wants to understand why you chose them."
+    },
+    {
+      "screen": "self-review",
+      "time": "24–27 min",
+      "source": "Programme R01; frozen first-attempt evidence",
+      "action": "Save the first attempt. Tell your teacher what was clear."
+    },
+    {
+      "screen": "error-analysis",
+      "time": "27–32 min",
+      "source": "Programme R01; actual learner output",
+      "action": "Look at actual examples. Choose one or two priorities."
+    },
+    {
+      "screen": "repair",
+      "time": "32–39 min",
+      "source": "Programme R01; targeted repair after diagnosis",
+      "action": "Choose practice that matches your first attempt."
+    },
+    {
+      "screen": "transfer",
+      "time": "39–45 min",
+      "source": "Programme R01; fresh teacher-authored transfer",
+      "action": "Use what you practised in a new sentence, then say one example aloud."
+    },
+    {
+      "screen": "reflect-homework",
+      "time": "45–50 min",
+      "source": "Corrected programme R01 reflection and homework",
+      "action": "Compare the attempts. Choose your next practice goal."
+    }
+  ],
+  "implementedTiming": "2+4+4+6+3+5+3+5+7+6+5 = 50 minutes",
+  "implementationNote": "Source proposal preserved; implemented routes above include final parent integration. R01 uses eight familiar picture probes instead of four definition probes. U02-L01 separates source ex.9 from the additional supported school comparison."
+}

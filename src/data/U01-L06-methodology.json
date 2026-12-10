@@ -1,0 +1,492 @@
+{
+  "lessonId": "U01-L06",
+  "title": "My inspiration project",
+  "minutes": 50,
+  "framework": "D Speaking; retrieval and selective consolidation support the communicative task.",
+  "authority": {
+    "programme": "source-materials/Think2_110_lessons.original.json sequence6",
+    "spreadsheet": "110 уроков row9; row10 is R01, not this lesson",
+    "verified": "Read original JSON/XLSX and actual SB/TB Unit1 PDF text; read approved L01 and latest L05."
+  },
+  "outcome": "An independently organised 60–90-second talk about a role model with concrete examples, followed by three relevant answers; then an improved second take.",
+  "scope": "Teacher-authored programme project drawing on already taught SB12–19. It is not a new numbered textbook exercise, not a repeat of every Unit1 exercise, and not the subsequent R01 progress check.",
+  "sourceMap": [
+    {
+      "source": "SB13 ex7–8; TB T13",
+      "use": "Recall eight adjectives through four-image pages and explain a quality using an action.",
+      "status": "Author retrieval from previously completed content",
+      "key": "active; cheerful; laid-back; creative; positive; talented; brave; charming"
+    },
+    {
+      "source": "SB13 ex9–10; TB T13",
+      "use": "Retain choosing somebody admirable and supporting qualities with examples; source-person or fictional alternative protects personal choice.",
+      "status": "Project transfer, not full repeat of original lesson"
+    },
+    {
+      "source": "SB17 ex7–8; TB T17",
+      "use": "Short optional collocation retrieval and relevant chunks in learner plan.",
+      "key": "make a mistake/an appearance; do your best/work; get a job/a reputation; lose a race/your life; take a risk/a photograph; form a group/an opinion. The six leftovers accept have; do not mark it uniquely correct.",
+      "status": "Only selected relevant chunks; don't force all twelve into a talk"
+    },
+    {
+      "source": "SB16–17 ex5–6; TB T17",
+      "use": "Brief diagnostic tense choices, then selective clarification; finished event vs experience, not a new grammar presentation.",
+      "key": "Past Simple for specified finished past; Present Perfect for experience/continuing relevance with no finished-time specification."
+    },
+    {
+      "source": "SB18 Key Language ex5–7; TB T18",
+      "use": "Recall fitting encouragement in short response; optional teacher support before project.",
+      "key": [
+        "That's a great idea.",
+        "You've got to make it happen.",
+        "You should definitely do it.",
+        "I'll help you if you want."
+      ],
+      "status": "Not a compulsory component of descriptive monologue"
+    },
+    {
+      "source": "SB17 ex10 + SB19 ex5–6; TB T17/T19; U01-L05 saved draft/revision",
+      "use": "Use previous text only as evidence store; transform into keywords and oral four-point structure.",
+      "status": "Do not write a second full passage or reread it as an independent talk"
+    },
+    {
+      "source": "Corrected programme U01-L06",
+      "use": "60–90-second talk, three follow-ups, second take, rerecord and mini-quiz homework.",
+      "status": "Teacher-authored project; OGE-style four-point bridge, not an official FIPI assessment"
+    },
+    {
+      "source": "SB13 familiar profile facts; SB14 just/already/yet rules",
+      "use": "Four added teacher-authored marker, placement and participle revision items before project preparation. Keys: just; yet; has already run; has never studied.",
+      "status": "Supplementary recycling of previously taught language; not substitution for original source exercises"
+    }
+  ],
+  "criteria": [
+    {
+      "id": "content",
+      "text": "The listener knows who the person is and why the speaker chose them."
+    },
+    {
+      "id": "evidence",
+      "text": "Qualities are supported by at least two concrete actions/examples, rather than only a list of adjectives."
+    },
+    {
+      "id": "organisation",
+      "text": "Four prompts are covered in a clear order; links such as because and for example support understanding."
+    },
+    {
+      "id": "independence",
+      "text": "Talk lasts about60–90seconds and uses keywords rather than reading a full script. Record actual support used."
+    },
+    {
+      "id": "interaction",
+      "text": "Three follow-up questions receive relevant answers; asking for repetition is allowed."
+    },
+    {
+      "id": "language",
+      "text": "Relevant vocabulary and tense choices are intelligible; both tenses are recycled where the chosen facts warrant them, without inventing dated events."
+    }
+  ],
+  "fourPoints": [
+    "Who the person is and how you know or know about them.",
+    "Their qualities, supported by examples.",
+    "An achievement or helpful action; add a dated event only if you know it.",
+    "Why this person inspires you or what you can learn from them."
+  ],
+  "choicePolicy": "Offer own real person, somebody known about, an already studied SB profile, or an explicitly fictional person. Never demand family history. Label fiction; don't merge invented dates with a source biography. Source cards represent textbook accounts, not verified current2026 biographical updates.",
+  "comfortCards": [
+    {
+      "name": "Renata",
+      "source": "SB13 profile",
+      "facts": [
+        "She works as a teacher in São Paulo.",
+        "She stays positive.",
+        "She has already run two half-marathons.",
+        "Her husband died three years before the source account."
+      ],
+      "caution": "Avoid requiring the bereavement detail. 'Three years ago' is relative to the book account, not2026."
+    },
+    {
+      "name": "Deming",
+      "source": "SB13 profile",
+      "facts": [
+        "He paints buildings from memory and pictures from his imagination.",
+        "He has never studied art.",
+        "He has already sold paintings and has won a place at an art school."
+      ],
+      "caution": "Do not invent a date or demand Past Simple without a dated fact."
+    },
+    {
+      "name": "Mr Ronay",
+      "source": "SB13 profile",
+      "facts": [
+        "He is a talented pianist.",
+        "When he was younger, he played concerts around the world.",
+        "He now teaches piano."
+      ],
+      "caution": "The age and now are in the source account."
+    }
+  ],
+  "followUps": {
+    "instruction": "Ask exactly three, one at a time; don't display a completed response. Select genuine content-dependent questions where possible.",
+    "default": [
+      "Which quality of this person do you admire most, and why?",
+      "Can you tell me another example of what this person has done?",
+      "What would you like to learn from this person?"
+    ],
+    "conditional": [
+      "When did that happen? — only when the learner has introduced an event and knows its time.",
+      "How long have you known or known about this person? — don't require an invented duration.",
+      "How did that action help somebody?"
+    ],
+    "support": [
+      "Could you repeat that, please?",
+      "Let me think.",
+      "I think…because…",
+      "For example,…"
+    ],
+    "assessment": "Relevant answers may be short. Do not equate long answers or compulsory Past Simple with success."
+  },
+  "stages": [
+    {
+      "id": "hook",
+      "time": "0–3 min",
+      "aim": "Create an audience and retrieve a meaningful reason for choosing a person.",
+      "say": "Today you will help me understand why one person deserves admiration. You may use your last text, a book person, or an imaginary person.",
+      "procedure": "Recall one idea from L05 without opening the whole text first. Explain the audience purpose: listener chooses a quality or action they would like to copy.",
+      "icq": [
+        [
+          "Must you choose a family member?",
+          "No."
+        ]
+      ],
+      "feedback": "Respond to the content; no correction sequence yet."
+    },
+    {
+      "id": "adjectives",
+      "time": "3–7 min",
+      "aim": "Retrieve all eight personality adjectives with reduced support.",
+      "say": "Look at four pictures. Say the word before showing the label. Choose one and explain a possible action.",
+      "procedure": "Two sets of four, all eight previously taught words retained. Hidden labels→independent recall→reveal/self-check. Pictures suggest meanings, not proof of a real person's personality. Clarify only actual confusions with MFP bank.",
+      "icq": [
+        [
+          "Say the word before or after showing it?",
+          "Before."
+        ]
+      ],
+      "feedback": "One useful pronunciation retry; avoid repeating the whole L01 lesson."
+    },
+    {
+      "id": "collocations",
+      "time": "7–10 min",
+      "aim": "Retrieve make/do/get/lose/take/form in meaningful chunks.",
+      "say": "Complete a useful phrase, then tell me how it could describe a person or an action.",
+      "procedure": "Short set from SB17: make a mistake; do your best; get a reputation; take a risk; form a group. Keep optional wider reference. Attempt first; optional verb bank after difficulty; use one fitting phrase in a new oral sentence.",
+      "icq": [
+        [
+          "Must all these phrases be in your final talk?",
+          "No."
+        ]
+      ],
+      "feedback": "Accept accurate alternatives where context permits. Do not label author-made retrieval items as original numbered ex7."
+    },
+    {
+      "id": "tense",
+      "time": "10–14 min",
+      "aim": "Diagnose and repair only the tense contrasts needed for the talk.",
+      "say": "Which sentence fits the time clue? Tell me what helped you choose. We will practise only what needs help.",
+      "procedure": "Use2–3 clearly labelled teacher retrieval pairs, e.g.She has helped people for years / She helped a neighbour yesterday. Independent first. Clarify experience/continuing period vs finished event only where needed; practise repaired pattern with a fresh fact, not fabricated personal details.",
+      "icq": [
+        [
+          "Do you choose before I explain?",
+          "Yes."
+        ]
+      ],
+      "ccq": [
+        [
+          "Does yesterday name finished past time?",
+          "Yes."
+        ],
+        [
+          "Does 'I have known her for five years' connect the past with now?",
+          "Yes."
+        ]
+      ],
+      "feedback": "If accurate, shorten clarification and give a meaningful follow-up; keep saved minutes for rehearsal."
+    },
+    {
+      "id": "review-perfect",
+      "say": "Read the clue. Try first, then choose a hint if needed. Say the complete sentence after checking.",
+      "time": "14–18 min",
+      "aim": "Retrieve recent events, completed achievements and unfinished actions; correct the participle."
+    },
+    {
+      "id": "mission",
+      "time": "18–20 min",
+      "aim": "Establish communicative outcome and transparent success criteria.",
+      "say": "Give me a60–90-second talk. Help me choose one quality or action I could learn from this person. Afterwards I will ask three questions.",
+      "procedure": "Show four content prompts and concise criteria; listener has a real listening purpose. Clarify that smooth communication matters more than error-free recitation. No official OGE score or textbook-key claim.",
+      "icq": [
+        [
+          "Full written script or short notes?",
+          "Short notes."
+        ],
+        [
+          "How many follow-up questions?",
+          "Three."
+        ]
+      ],
+      "feedback": "Learner paraphrases the first action; don't test every instruction."
+    },
+    {
+      "id": "choose-evidence",
+      "time": "20–24 min",
+      "aim": "Select trustworthy content and relevant evidence.",
+      "say": "Choose your person. For each quality, add what the person actually does. If you don't know a date, don't invent one.",
+      "procedure": "Optional L05 draft is disclosed only as a content source. Select two or three qualities and at least two concrete actions. Source-person cards stay attributable; fiction explicitly labelled. Teacher asks 'What does that show?' rather than supplying all ideas.",
+      "icq": [
+        [
+          "Can a book person or fictional person be chosen?",
+          "Yes."
+        ]
+      ],
+      "ccq": [
+        [
+          "Is 'She is brave' a specific action?",
+          "No."
+        ],
+        [
+          "Does an example explain why the quality fits?",
+          "Yes."
+        ]
+      ],
+      "feedback": "Check evidence sufficiency before correcting grammar."
+    },
+    {
+      "id": "plan",
+      "time": "24–30 min",
+      "aim": "Organise a short coherent talk without writing a script.",
+      "say": "Put your ideas under the four prompts. Use keywords. Add because or for example where it helps the listener.",
+      "procedure": "Four-point plan, each with brief notes. Transfer selected content from previous screen; never silently fill it. If L05 paragraph imported, learner selects keywords and closes full text. Teacher models one unrelated single line only if needed. No fixed sentence count.",
+      "icq": [
+        [
+          "Do you need a complete paragraph here?",
+          "No."
+        ]
+      ],
+      "feedback": "Check coherence and factual basis; ask learner which point is hardest."
+    },
+    {
+      "id": "rehearsal",
+      "time": "30–33 min",
+      "aim": "Build confidence and prepare responsive speech.",
+      "say": "Try a short part first. You can listen to one model, echo it, and change it. Then try with only your own keywords.",
+      "procedure": "Point/choose→hear→echo→one changed line→linked chunk. Show optional stems one at a time; practise key stress and one transition. Give30seconds of quiet mental rehearsal. Hide full stems for independent take; retain accessible prompt headings/keywords.",
+      "icq": [
+        [
+          "Will a complete model talk stay on screen?",
+          "No."
+        ]
+      ],
+      "feedback": "One specific strength and one manageable delivery adjustment; don't pre-correct every possible error."
+    },
+    {
+      "id": "talk",
+      "time": "33–37 min",
+      "aim": "Give an independent talk and respond to the listener.",
+      "say": "Use your keywords. I will listen without interrupting. When you finish, I will ask three questions, one at a time.",
+      "procedure": "60–90seconds talk; don't force the learner to fill silence to reach an arbitrary word count. Allow a brief pause. Ask exactly three relevant follow-ups from bank, with wait time. Note actual examples and support use; no live correction unless communication breaks. Listener reports one quality/action they would like to copy.",
+      "icq": [
+        [
+          "Will I stop you for every grammar error?",
+          "No."
+        ]
+      ],
+      "feedback": "Save correction until next stage. Four minutes is tight: limit teacher turns; if needed use a little second-take allocation, not fewer than three follow-ups."
+    },
+    {
+      "id": "feedback",
+      "time": "37–42 min",
+      "aim": "Respond to content and make a focused accuracy/clarity improvement.",
+      "say": "I understood that…because you explained… . Which part was clear? Here are two lines I heard. Can you improve one?",
+      "procedure": "Content first, then self-reflection. Display actual short examples including a successful line if useful. Elicit correction; clarify one or two patterns; model pronunciation and repeat improved chunk. Record feedback action chosen by learner. Never invent errors and attribute them to Natasha.",
+      "icq": [
+        [
+          "Are all examples necessarily wrong?",
+          "No."
+        ]
+      ],
+      "feedback": "Choose an achievable target such as clearer example, finished-time tense or stressed keyword; don't rewrite the whole talk."
+    },
+    {
+      "id": "second-take",
+      "time": "42–47 min",
+      "aim": "Reuse an improvement and increase independent delivery.",
+      "say": "Give the talk again. Keep your ideas and improve your chosen point. Try with fewer prompts if you are ready.",
+      "procedure": "Allow1minute note adjustment; repeat60–90seconds; teacher listens for chosen target and independence. One short clarification question only if needed: the three required questions were already asked. Compare concrete evidence, not vague better/worse. Save first and second notes/recordings separately if available.",
+      "icq": [
+        [
+          "A new person or an improved version?",
+          "An improved version."
+        ]
+      ],
+      "feedback": "Name the actual improvement and one next step. Don't compel unsupported performance if the learner needs accessible keyword prompts."
+    },
+    {
+      "id": "exit",
+      "time": "47–50 min",
+      "aim": "Reflect on evidence of progress and set the exact programme homework.",
+      "say": "What helped you speak? What will you change in your recording? At home, rerecord after today's feedback and complete the mini vocabulary quiz.",
+      "procedure": "Learner rates criteria with evidence; note level of support used. Set rerecord plus short author-made quiz on the eight adjectives and selected collocations. Specify feedback target and usual return channel. No invented workbook reference or extra full written essay.",
+      "icq": [
+        [
+          "What are the two homework parts?",
+          "Rerecord and mini vocabulary quiz."
+        ]
+      ],
+      "feedback": "Finish with one supported success, one next practice target."
+    }
+  ],
+  "mfp": {
+    "meaning": {
+      "admire": "Respect a person for a quality/action, not necessarily fame or attraction.",
+      "evidence": "A quality labels a characteristic; an action illustrates it.",
+      "tenses": "Present Perfect can describe experience or a period continuing to now; Past Simple locates a completed past event. Present Simple remains natural for habitual helpful actions."
+    },
+    "form": [
+      "be+adjective; no plural-s on adjective.",
+      "quality+because+subject+verb; For example,+clause.",
+      "have/has+past participle; haven't/hasn't+participle.",
+      "Past Simple regular/irregular; did/didn't+base; when+finished event.",
+      "I have known/about distinction: I’ve known her… / I’ve known about her… . Known about does not imply personal acquaintance.",
+      "for+duration; since+starting point, only if relevant to already taught language; don't expand to next unit syllabus.",
+      "Encouragement: should+base; I'll+base; You've got to+base, not make it to happen."
+    ],
+    "ccqs": [
+      [
+        "Can an ordinary person be admirable?",
+        "Yes."
+      ],
+      [
+        "Must I have met a famous person to know about them?",
+        "No."
+      ],
+      [
+        "Do we know exactly when from 'She has helped many people'?",
+        "Not from that sentence."
+      ],
+      [
+        "Can I naturally say 'She has helped yesterday'?",
+        "No; She helped yesterday."
+      ],
+      [
+        "Does a true description require every sentence in Present Perfect?",
+        "No."
+      ],
+      [
+        "Does 'I'll help you if you want' force acceptance?",
+        "No."
+      ]
+    ],
+    "adjectives": [
+      [
+        "active",
+        "/ˈæk.tɪv/",
+        "AC-tive",
+        "Always doing things? Yes."
+      ],
+      [
+        "cheerful",
+        "/ˈtʃɪə.fəl/",
+        "CHEER-ful",
+        "Usually happy? Yes."
+      ],
+      [
+        "laid-back",
+        "/ˌleɪdˈbæk/",
+        "laid-BACK",
+        "Usually relaxed/easy-going? Yes. Always lazy? No."
+      ],
+      [
+        "creative",
+        "/kriˈeɪ.tɪv/",
+        "cre-A-tive",
+        "Original ideas? Yes."
+      ],
+      [
+        "positive",
+        "/ˈpɒz.ə.tɪv/",
+        "POS-i-tive",
+        "Looks for good possibilities? Yes. Never has problems? No."
+      ],
+      [
+        "talented",
+        "/ˈtæl.ən.tɪd/",
+        "TAL-ent-ed",
+        "Very good at an activity? Yes."
+      ],
+      [
+        "brave",
+        "/breɪv/",
+        "BRAVE",
+        "Acts despite difficulty/fear? Yes. Never feels fear? Not necessarily."
+      ],
+      [
+        "charming",
+        "/ˈtʃɑː.mɪŋ/",
+        "CHARM-ing",
+        "Easy to like? Yes. Necessarily physically beautiful? No."
+      ]
+    ],
+    "pronunciation": {
+      "models": [
+        "I adMIRE her because she HELPS people.",
+        "She’s already DONE a lot for the TEAM.",
+        "She HELPED her neighbour LAST WEEK.",
+        "That’s WHY I admire her."
+      ],
+      "focus": "Prominence on quality/action/time contrast; chunk boundaries rather than equal stress. I've/aɪv/, she's/ʃiːz/, worked/wɜːkt/, helped/helpt/. Accept intelligibility; do not demand accent imitation.",
+      "drill": "Listen→echo useful chunk→backchain if needed→change one personally/source-valid element→say independently. Example: people→helps people→because she helps people→I admire her because she helps people."
+    },
+    "errors": [
+      [
+        "She is braves / very talent",
+        "She is brave / very talented."
+      ],
+      [
+        "She has helped yesterday",
+        "She helped yesterday."
+      ],
+      [
+        "She didn't helped",
+        "She didn't help."
+      ],
+      [
+        "I know her for five years",
+        "I’ve known her for five years, where duration genuinely applies."
+      ],
+      [
+        "Only adjective list",
+        "Ask 'What does the person do that shows this?'"
+      ],
+      [
+        "Full-script reading",
+        "Extract keywords and retry a shorter chunk, then rebuild."
+      ],
+      [
+        "Fact invented to force both tenses",
+        "Remove invented fact; use only warranted language."
+      ]
+    ]
+  },
+  "implementation": [
+    "Keep saved L05 work intact; import/disclose it optionally and store L06 separately.",
+    "Two sets of four images; no dropdown answerbanks.",
+    "Tense/lexical keys teacher-only until attempt.",
+    "Open project content has criteria, not a fabricated answer key.",
+    "Actual feedback collection with blank teacher inputs; do not prefill learner errors.",
+    "Support can be shown/hidden and support-level recorded. Do not call a full-script read independent.",
+    "60–90sec timer optional start/stop/reset, never abrupt forced cut-off.",
+    "No need for new sourceaudio/video or replay of all prior lessons.",
+    "MFP teacher-only; small optional speaking stems near actual task."
+  ]
+}

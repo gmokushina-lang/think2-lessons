@@ -1,0 +1,280 @@
+{
+  "lesson_id": "U01-L04",
+  "programme": {
+    "json": "source-materials/Think2_110_lessons.original.json · U01-L04",
+    "xlsx": "source-materials/TeachingJoy_Think2_OGE2028_110_Lessons_CORRECTED.xlsx · 110 уроков row7",
+    "rows_agree": true,
+    "can_do": "Notice and use phrases for offering encouragement",
+    "skill": "Listening + functions + speaking",
+    "grammar": "Present Perfect in functional dialogue (recycling)",
+    "celtastages": "Lead-in → Prediction → Listening for gist → Listening for detail → Language focus → Speaking → Feedback",
+    "final_task": "Role-play helping a friend with a challenge",
+    "homework": "Record 4 encouraging responses with natural intonation",
+    "minutes": 50
+  },
+  "sources": {
+    "SB": "Supplied Student’s Book printed p18 and Unit1 section of p120",
+    "TB": "Teacher’s Book T18 (PDF32), Pronunciation T121 (PDF135)",
+    "media": [
+      {
+        "track": "1.05",
+        "source": "Thk2e_BE_L2_SB_Unit_1_p18_t05.mp3",
+        "target": "public/assets/lessons/U01-L04/track-1-05.mp3"
+      },
+      {
+        "track": "1.06",
+        "source": "Thk2e_BE_L2_SB_Unit_1_p19_t06.mp3",
+        "target": "public/assets/lessons/U01-L04/track-1-06.mp3",
+        "note": "p19 in filename; exercise reference is SBp120 Unit1."
+      },
+      {
+        "track": "1.07",
+        "source": "Thk2e_BE_L2_SB_Unit_1_p19_t07.mp3",
+        "target": "public/assets/lessons/U01-L04/track-1-07.mp3",
+        "note": "p19 in filename; exercise reference is SBp120 Unit1."
+      }
+    ]
+  },
+  "coverage": [
+    {
+      "page": 18,
+      "exercise": 1,
+      "screens": [
+        "thank-you-photos",
+        "listen-check"
+      ],
+      "items": "Original photo connection question and complete14-turn Mike/Emma dialogue.",
+      "key": "They are planning something for their music teacher who leaves the school next month.",
+      "procedure": "Photo prediction before listening/read-check; original context, people and ideas preserved."
+    },
+    {
+      "page": 18,
+      "exercise": 2,
+      "screen": "dialogue-detail",
+      "items": 4,
+      "key": [
+        "He’s leaving the school.",
+        "Because he is a good teacher and his lessons are fun.",
+        "She rejects the concert: none are good singers/musicians.",
+        "She likes the recording."
+      ],
+      "procedure": "Answer each original question and select/mark original evidence."
+    },
+    {
+      "page": 18,
+      "exercise": 3,
+      "screen": "discuss-ideas",
+      "items": 2,
+      "key": "Open opinions supported by reasons.",
+      "procedure": "Teacher partner; optional stem and keyword notes, no compulsory private disclosure."
+    },
+    {
+      "page": 18,
+      "exercise": 4,
+      "screen": "fluency-phrases",
+      "conversations": 2,
+      "physical_gaps": 6,
+      "original_underlined": [
+        "Are you sure?",
+        "that sort of thing",
+        "and that’s that",
+        "No, I don’t think so",
+        "Let’s face it",
+        "You know what?"
+      ],
+      "key": {
+        "1": "I don’t think so",
+        "2": [
+          "Are you sure",
+          "You know what"
+        ],
+        "3": "that sort of thing",
+        "4": "Let’s face it",
+        "5": "Are you sure",
+        "6": "and that’s that"
+      },
+      "procedure": "Produce phrases for the two original conversations; optional source bank; expressions can repeat."
+    },
+    {
+      "page": 18,
+      "exercise": 5,
+      "screen": "encouragement",
+      "items": 4,
+      "key": [
+        "I’ll help you if you want.",
+        "That’s a great idea.",
+        "You’ve got to make it happen.",
+        "You should definitely do it."
+      ],
+      "procedure": "Independent response first, optional original Key Language bank, then contextual explanation and drilling."
+    },
+    {
+      "page": 120,
+      "unit": 1,
+      "exercise": 1,
+      "screen": "intonation-notice",
+      "items": "Full6-turn Henry/Lucy surf dialogue.",
+      "track": "1.06",
+      "procedure": "Read/listen to the exact original model."
+    },
+    {
+      "page": 120,
+      "unit": 1,
+      "exercise": 2,
+      "screen": "intonation-notice",
+      "question": "Which words show that Lucy likes Henry’s idea?",
+      "key": [
+        "great",
+        "course",
+        "fun",
+        "definitely"
+      ],
+      "procedure": "Mark source words before teacher reveals keys."
+    },
+    {
+      "page": 120,
+      "unit": 1,
+      "exercise": 3,
+      "screen": "intonation-repeat",
+      "track": "1.07",
+      "procedure": "Listen/repeat the original six-turn dialogue; roles, chunking and optional fading of the same model."
+    },
+    {
+      "page": 18,
+      "exercise": 6,
+      "screens": [
+        "dialogue-plan",
+        "dialogue-write"
+      ],
+      "ideas": [
+        "a surprise party for your mum",
+        "an outing with your friends",
+        "a present for someone in hospital"
+      ],
+      "own_idea_allowed": true,
+      "key": "Open short dialogue using Key Language.",
+      "procedure": "Choose a source/own context, plan in small steps and write a learner-created dialogue; no finished model for copying."
+    },
+    {
+      "page": 18,
+      "exercise": 7,
+      "screen": "act-out",
+      "key": "Open role-play assessed for fitting encouragement and clear attitude.",
+      "procedure": "Act out the learner-written ex6 dialogue, teacher as partner; repeat with one improvement."
+    }
+  ],
+  "extensions": [
+    {
+      "screen": "feedback",
+      "source": "Programme CELTA feedback",
+      "purpose": "Actual learner language only."
+    },
+    {
+      "screen": "exit",
+      "source": "Programme homework",
+      "items": 4,
+      "purpose": "Record4encouragingresponses with natural intonation; source ex5 prompts reused."
+    }
+  ],
+  "notes": [
+    "No new listening story or synthetic audio.",
+    "The SB speaker Henry is retained; TB pronunciation commentary says Harry in error.",
+    "Ex4gap2 accepts two source variants, and Are you sure repeats in gap5. Do not force one-use-only matching.",
+    "Present Perfect is recycling in functional context, not a new grammar syllabus.",
+    "Source exercises and optional support are separate; response production is not silently replaced with MCQ."
+  ],
+  "status": "Data/source preparation complete. Parent owns media verification, rendering, integration and browser QA.",
+  "framework_adaptation": {
+    "framework": "A · Functional Language",
+    "screens": 15,
+    "minutes": 50,
+    "added": [
+      "function-highlight: independent selection of genuine supportive model lines",
+      "function-clarify: four original box phrases, purpose selection, meaning/form/pronunciation/appropriacy clarification after an attempt"
+    ],
+    "retained": "All original p18 ex1–7 and p120 ex1–3, full one-page model, original field keys and stored work.",
+    "route": [
+      {
+        "time": "0–3 min",
+        "stage": "Lead-in / Context",
+        "aim": "Establish a realistic reason to thank and support someone."
+      },
+      {
+        "time": "3–7 min",
+        "stage": "Model Dialogue / Text",
+        "aim": "Understand the communicative situation and check the photo prediction."
+      },
+      {
+        "time": "7–11 min",
+        "stage": "Model Dialogue / Text: Comprehension",
+        "aim": "Understand the problem, proposals and responses before language analysis."
+      },
+      {
+        "time": "11–13 min",
+        "stage": "Response to Context",
+        "aim": "Express a brief supported opinion about the original proposals."
+      },
+      {
+        "time": "13–17 min",
+        "stage": "Supporting Discourse Language",
+        "aim": "Retrieve the six original discourse chunks without confusing them with the four target functional exponents."
+      },
+      {
+        "time": "17–20 min",
+        "stage": "Highlighting Functional Exponents",
+        "aim": "Notice how Emma supports Mike and distinguish encouragement from an offer of help."
+      },
+      {
+        "time": "20–25 min",
+        "stage": "Clarification: M/F/P and Appropriacy",
+        "aim": "Clarify the four target exponents and practise an interested, supportive delivery."
+      },
+      {
+        "time": "25–29 min",
+        "stage": "Controlled Practice + Feedback",
+        "aim": "Select/write the appropriate source exponent independently in each original mini-dialogue, then justify and check."
+      },
+      {
+        "time": "29–32 min",
+        "stage": "Clarification / Pronunciation: Noticing",
+        "aim": "Notice the prominent words and engaged intonation in the original surf dialogue."
+      },
+      {
+        "time": "32–35 min",
+        "stage": "Controlled Pronunciation Practice",
+        "aim": "Rehearse the original model with accurate prominence and interested delivery."
+      },
+      {
+        "time": "35–37 min",
+        "stage": "Semi-controlled Practice: Planning",
+        "aim": "Choose one original context or a comfortable invented situation and prepare a brief exchange."
+      },
+      {
+        "time": "37–41 min",
+        "stage": "Semi-controlled Practice: Dialogue Preparation",
+        "aim": "Write a source-based supportive exchange with a proposal, need/doubt and response."
+      },
+      {
+        "time": "41–47 min",
+        "stage": "Freer Practice / Role-play",
+        "aim": "Use encouragement to help the partner decide on a realistic next step."
+      },
+      {
+        "time": "47–49 min",
+        "stage": "Feedback on Content and Accuracy",
+        "aim": "Evaluate the communicative outcome before correcting selected actual learner language."
+      },
+      {
+        "time": "49–50 min",
+        "stage": "Exit / Transfer",
+        "aim": "Produce one fitting response independently and set four recorded responses for homework."
+      }
+    ],
+    "feedback": "Content outcome first, then actual learner accuracy and a reused improved line."
+  },
+  "picture_warmup_adaptation": {
+    "user_request": "Replace the abstract photograph connection task with an interpretable illustration and speaking support.",
+    "scope": "First warm-up only. Original dialogue, listening and comprehension tasks retained.",
+    "student_action": "Identify visible people/actions and suggest a way to thank the teacher using optional stems."
+  }
+}
