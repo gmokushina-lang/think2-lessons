@@ -1,0 +1,115 @@
+{
+  "id": "U02-L02",
+  "programmeSource": "User-supplied corrected XLSX, sheet 110 уроков, lesson U02-L02",
+  "book": "Think 2 Second Edition British English, printed SB p22 (PDF index21), TB T22 (index35)",
+  "framework": {
+    "type": "A · Grammar, supporting Vocabulary and Speaking",
+    "route": "Context → notice → Meaning → Form → Pronunciation → controlled classification → verb forms → transformations → school vocabulary → planning → communicative interview → content/accuracy feedback.",
+    "scope": "All SB p.22 ex.1–7, all 12 photos and the original 2.02 recording. Historical Aron account, not current news. No articles grammar, no present perfect continuous. Full worksheet/homework is outside the 50-minute core."
+  },
+  "sources": [
+    {
+      "exercise": 1,
+      "items": 6,
+      "screen": "notice",
+      "key": "TB T22",
+      "originalText": "Complete previous article preserved"
+    },
+    {
+      "exercise": 2,
+      "items": "2 markers + 2 rule gaps",
+      "screen": "meaning"
+    },
+    {
+      "exercise": 3,
+      "items": "12 expressions, 2 fixed examples, 10 classified",
+      "screen": "time-sort"
+    },
+    {
+      "exercise": 4,
+      "items": 4,
+      "screen": "verb-practice",
+      "key": "TB T22"
+    },
+    {
+      "exercise": 5,
+      "items": 5,
+      "screen": "transform",
+      "key": "TB T22; full prompt4 retained"
+    },
+    {
+      "exercise": 6,
+      "items": "12 original A–L photographs, subjects1–12, 3 sets of4",
+      "screen": "subjects",
+      "audio": "Verified filename Thk2e_BE_L2_SB_Unit_2_p22_t02.mp3 = 2.02"
+    },
+    {
+      "exercise": 7,
+      "items": 3,
+      "screen": "prepare + interview",
+      "adaptation": "Individual teacher–learner interview, optional fictional identity, club recommendation extension"
+    }
+  ],
+  "extensions": [
+    "context timeline",
+    "form tile builder",
+    "teacher-modelled pronunciation",
+    "club recommendation",
+    "six programme homework transformations"
+  ],
+  "timing": [
+    {
+      "id": "context",
+      "time": "0–3 min"
+    },
+    {
+      "id": "notice",
+      "time": "3–6 min"
+    },
+    {
+      "id": "meaning",
+      "time": "6–10 min"
+    },
+    {
+      "id": "form",
+      "time": "10–13 min"
+    },
+    {
+      "id": "pronunciation",
+      "time": "13–15 min"
+    },
+    {
+      "id": "time-sort",
+      "time": "15–19 min"
+    },
+    {
+      "id": "verb-practice",
+      "time": "19–24 min"
+    },
+    {
+      "id": "transform",
+      "time": "24–29 min"
+    },
+    {
+      "id": "subjects",
+      "time": "29–36 min"
+    },
+    {
+      "id": "prepare",
+      "time": "36–40 min"
+    },
+    {
+      "id": "interview",
+      "time": "40–47 min"
+    },
+    {
+      "id": "feedback",
+      "time": "47–49 min"
+    },
+    {
+      "id": "exit",
+      "time": "49–50 min"
+    }
+  ],
+  "testedLanguage": "No Unit Test status asserted; author-created OGE tense practice is not an official exam item."
+}

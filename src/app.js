@@ -27,7 +27,9 @@ async function loadLesson(id){
  state.index=Math.max(0,Math.min(lesson.screens.length-1,Number(state.index)||0));
  board=new Whiteboard(overlays,id);teacher=false;revealed=false;profileIndex=0;evidenceIndex=0;gapIndex=0;selectedToken=null;seconds=timerLimit();
 }
-await loadLesson('U01-L01');
+const requestedLesson=new URLSearchParams(location.search).get('lesson');
+await loadLesson(manifest.lessons.some(x=>x.lesson_id===requestedLesson&&x.data_file)?requestedLesson:'U01-L01');
+if(requestedLesson&&lesson.id===requestedLesson)state.view='lesson';
 function timerLimit(){return Number(lesson.timerSeconds)||90;}
 function save(){try{localStorage.setItem(key,JSON.stringify(state));}catch{document.querySelector('#save-status')?.replaceChildren('Storage full — export progress.');}}
 function values(){const id=lesson.screens[state.index].id;return state.values[id]||(state.values[id]={});}

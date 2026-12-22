@@ -251,11 +251,13 @@
       "textbook_pages": "SB p. 22",
       "screens": [],
       "teacher_notes": [],
-      "status": "not_started",
-      "source_note": "По загруженному Think 2 SB: p. 22. Основной контент и порядок привязаны к книге; CELTA-этапы и ОГЭ-вставка — авторские. WB не предоставлен.",
+      "status": "available",
+      "source_note": "Original corrected programme row verified against supplied XLSX. All SB p.22 ex.1–7 retained; TB T22 keys; original school-subject photos A–L and audio 2.02. Original lesson plus contextual MFP and supported interview extension.",
       "source_status": "SB pages verified; lesson tasks adapted",
       "lesson_type": "Грамматика",
-      "lesson_framework": "A · Grammar"
+      "lesson_framework": "A · Grammar",
+      "data_file": "U02-L02.js",
+      "screen_count": 13
     },
     {
       "sequence": 10,
