@@ -1,9 +1,9 @@
-import {renderPermission,bindPermission} from './PermissionLesson.js';
-import {renderDuration,bindDuration} from './DurationLesson.js';
-import {renderCourseLesson,bindCourseLesson} from './CourseLessonTasks.js';
-import {renderProjectSpeaking,bindProjectSpeaking} from './ProjectSpeakingTasks.js';
-import {renderAppreciationWarmup,bindAppreciationWarmup} from './AppreciationWarmup.js';
-import {renderRoleSupport,bindRoleSupport} from './RoleSupport.js';
+import {renderPermission,bindPermission} from './PermissionLesson.js?v=u02l03-1';
+import {renderDuration,bindDuration} from './DurationLesson.js?v=u02l03-1';
+import {renderCourseLesson,bindCourseLesson} from './CourseLessonTasks.js?v=u02l03-1';
+import {renderProjectSpeaking,bindProjectSpeaking} from './ProjectSpeakingTasks.js?v=u02l03-1';
+import {renderAppreciationWarmup,bindAppreciationWarmup} from './AppreciationWarmup.js?v=u02l03-1';
+import {renderRoleSupport,bindRoleSupport} from './RoleSupport.js?v=u02l03-1';
 const e=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const txt=x=>typeof x==='string'?x:x?.text||x?.question||'';
 const input=(key,v,hint,area=false)=>area?`<textarea data-field="${e(key)}" aria-label="${e(hint)}" placeholder="${e(hint)}">${e(v[key]||'')}</textarea>`:`<input data-field="${e(key)}" aria-label="${e(hint)}" placeholder="${e(hint)}" value="${e(v[key]||'')}">`;

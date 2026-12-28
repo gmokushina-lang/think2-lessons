@@ -1,4 +1,4 @@
-import {renderQuestSpecial,questShell,actionPicture} from './QuestView.js';
+import {renderQuestSpecial,questShell,actionPicture} from './QuestView.js?v=u02l03-1';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export function renderLesson2(ctx){
  const {screen:s,values:v,teacher,reveal}=ctx;

@@ -1,7 +1,7 @@
-import {renderNextLesson} from './NextLessonTasks.js';
-import {renderLosTopos} from './LosToposTasks.js';
-import {renderBookTask} from './BookTasks.js';
-import {renderLesson2} from './Lesson2Tasks.js';
+import {renderNextLesson} from './NextLessonTasks.js?v=u02l03-1';
+import {renderLosTopos} from './LosToposTasks.js?v=u02l03-1';
+import {renderBookTask} from './BookTasks.js?v=u02l03-1';
+import {renderLesson2} from './Lesson2Tasks.js?v=u02l03-1';
 export const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const field=(key,value,placeholder='',area=false)=>area?`<textarea data-field="${key}" placeholder="${esc(placeholder)}" aria-label="${esc(placeholder)}">${esc(value)}</textarea>`:`<input data-field="${key}" value="${esc(value)}" placeholder="${esc(placeholder)}" aria-label="${esc(placeholder)}">`;
 const select=(key,value,options,placeholder='Choose…')=>`<select data-field="${key}" aria-label="${esc(placeholder)}"><option value="">${esc(placeholder)}</option>${options.map(o=>`<option value="${esc(o)}" ${value===o?'selected':''}>${esc(o)}</option>`).join('')}</select>`;
