@@ -1,4 +1,4 @@
-import {cast,experiences,person,questAssets} from '../data/U01-L02-Quest.js?v=u02l03-2';
+import {cast,experiences,person,questAssets} from '../data/U01-L02-Quest.js?v=u02l03-3';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 export const portrait=(id,cls='')=>{const p=person(id);return `<span class="quest-portrait ${cls}" role="img" aria-label="${p.name}, ${p.role.toLowerCase()}" style="--portrait-position:${p.position*100/3}%;--hero-colour:${p.colour}"></span>`;};
 const button=(action,value,label,cls='',extra='')=>`<button data-quest-action="${action}" data-quest-value="${esc(value)}" class="${cls}" ${extra}>${label}</button>`;

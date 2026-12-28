@@ -1,4 +1,4 @@
-import {confirmAction} from './Confirmation.js?v=u02l03-2';
+import {confirmAction} from './Confirmation.js?v=u02l03-3';
 const clone=x=>JSON.parse(JSON.stringify(x));
 export class Whiteboard {
  constructor(root,lessonId){this.root=root;this.lessonId=lessonId;this.key=`teachingjoy:${lessonId}:whiteboard`;this.model={strokes:[],texts:[]};try{this.model=JSON.parse(localStorage.getItem(this.key))||this.model;}catch{}this.undoStack=[];this.redoStack=[];this.mode='pen';this.color='#445d4c';this.width=4;this.fontSize=30;this.selected=null;}

@@ -1,4 +1,4 @@
-import {adaptCharacterInterview} from './U01-L03-Characters.js?v=u02l03-2';
+import {adaptCharacterInterview} from './U01-L03-Characters.js?v=u02l03-3';
 const assets='public/assets/lessons/U01-L03';
 
 const paragraphs=[
