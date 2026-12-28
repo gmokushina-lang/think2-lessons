@@ -278,11 +278,13 @@
       "textbook_pages": "SB p. 23",
       "screens": [],
       "teacher_notes": [],
-      "status": "not_started",
-      "source_note": "По загруженному Think 2 SB: p. 23. Основной контент и порядок привязаны к книге; CELTA-этапы и ОГЭ-вставка — авторские. WB не предоставлен.",
+      "status": "available",
+      "source_note": "Original corrected XLSX verified; all SB p23 ex8–14 and original role-play ideas retained. TB T23 keys; original2.03 audio and TB T123 transcript teacher-only. Individual role-play and supported final negotiation.",
       "source_status": "SB pages verified; lesson tasks adapted",
-      "lesson_type": "Аудирование",
-      "lesson_framework": "C · Listening"
+      "lesson_type": "Аудирование + функциональный язык",
+      "lesson_framework": "C · Listening + A · Functional Language",
+      "data_file": "U02-L03.js",
+      "screen_count": 15
     },
     {
       "sequence": 11,

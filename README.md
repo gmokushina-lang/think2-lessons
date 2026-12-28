@@ -27,3 +27,5 @@ GitHub Actions publishes the repository to Pages on pushes to main. The workflow
 
 
 U02-L02: added full SB p.22 grammar and school subjects lesson, 50-minute A Grammar framework, original audio 2.02, source photos, translated speaking support, full English teacher plan. Direct link: https://gmokushina-lang.github.io/think2-lessons/?lesson=U02-L02
+
+U02-L03 added: Summer plans and permission, all SB p23 tasks and original2.03 audio. Direct link: https://gmokushina-lang.github.io/think2-lessons/?lesson=U02-L03

@@ -1,0 +1,138 @@
+{
+  "id": "U02-L03",
+  "programmeSource": "Original corrected XLSX sheet 110 уроков, lesson U02-L03; 50 minutes",
+  "mainFramework": {
+    "type": "C · Listening with A · Functional Language and freer speaking",
+    "route": "Visual context → activity vocabulary/prediction → gist listening → detail listening/evidence → present-perfect response → dialogue noticing → MFP → controlled language practice → one-to-one negotiation → feedback.",
+    "source": "SB p.23 ex.8–14 and original role-play; TB T23 keys; original audio 2.03 supplied locally. Extra gist orientation, controlled reply practice and final plan cards are teacher-authored, not a replacement recording or official OGE task."
+  },
+  "sourceCoverage": [
+    {
+      "source": "SBp23 ex8",
+      "screen": "match",
+      "items": "10 activities,4 originalphotos",
+      "key": "A6 B5 C8 D10"
+    },
+    {
+      "source": "SBp23 ex9",
+      "screen": "gist",
+      "items": 2,
+      "key": "Tomorrow6,7; mentioned4,8"
+    },
+    {
+      "source": "SBp23 ex10",
+      "screen": "detail",
+      "items": 6,
+      "key": "T F F T F F; corrections retained"
+    },
+    {
+      "source": "SBp23 ex11",
+      "screen": "experience",
+      "items": "personal experience, optionalfictional role"
+    },
+    {
+      "source": "SBp23 ex12",
+      "screen": "more",
+      "items": "additionalactivities"
+    },
+    {
+      "source": "SBp23 ex13",
+      "screen": "order",
+      "items": "2dialogues×4original lines",
+      "key": "printedorder2,4,3,1 /3,1,4,2"
+    },
+    {
+      "source": "SBp23 ex14",
+      "screen": "classify",
+      "items": "4exchanges×2lines",
+      "key": "APGP APRP APGP APGP"
+    },
+    {
+      "source": "Original roleplay",
+      "screen": "practice,negotiate",
+      "items": [
+        "borrow £20",
+        "come with him/her",
+        "copy his/her homework",
+        "get some help with homework",
+        "use his/her tablet"
+      ],
+      "adaptation": "teacher–learner pair; choice of originalprompt or ownidea; purposeful summer-plan negotiation"
+    }
+  ],
+  "audio": {
+    "source": "Thk2e_BE_L2_SB_Unit_2_p23_t03.mp3",
+    "track": "2.03",
+    "scriptSource": "TB T123,PDFindex136",
+    "scriptVisibility": "teacher-only"
+  },
+  "extensions": [
+    "prediction",
+    "controlledreplychoices",
+    "three summer-plan rolecards",
+    "negotiated plan/time/condition"
+  ],
+  "timing": [
+    {
+      "id": "context",
+      "time": "0–3 min"
+    },
+    {
+      "id": "match",
+      "time": "3–7 min"
+    },
+    {
+      "id": "predict",
+      "time": "7–9 min"
+    },
+    {
+      "id": "gist",
+      "time": "9–13 min"
+    },
+    {
+      "id": "detail",
+      "time": "13–19 min"
+    },
+    {
+      "id": "experience",
+      "time": "19–22 min"
+    },
+    {
+      "id": "more",
+      "time": "22–24 min"
+    },
+    {
+      "id": "order",
+      "time": "24–28 min"
+    },
+    {
+      "id": "language",
+      "time": "28–34 min"
+    },
+    {
+      "id": "classify",
+      "time": "34–37 min"
+    },
+    {
+      "id": "practice",
+      "time": "37–40 min"
+    },
+    {
+      "id": "prepare",
+      "time": "40–42 min"
+    },
+    {
+      "id": "negotiate",
+      "time": "42–48 min"
+    },
+    {
+      "id": "feedback",
+      "time": "48–49 min"
+    },
+    {
+      "id": "exit",
+      "time": "49–50 min"
+    }
+  ],
+  "testedLanguage": "No official UnitTest or OGE-test claim."
+}
