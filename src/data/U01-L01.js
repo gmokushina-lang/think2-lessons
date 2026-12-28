@@ -1,4 +1,4 @@
-import mfp from './U01-L01-MFP.js?v=u02l03-1';
+import mfp from './U01-L01-MFP.js?v=u02l03-2';
 const adjectives=['active','cheerful','laid-back','creative','positive','talented','brave','charming'];
 export default {
  assets:'public/assets/lessons/U01-L01',profilesFile:'profiles.json',unitLabel:'Unit 1',evidenceItems:[1,3,7],readingSource:'SB p.13',planScreenId:'plan',

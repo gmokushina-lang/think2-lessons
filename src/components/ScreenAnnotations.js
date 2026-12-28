@@ -1,4 +1,4 @@
-import {confirmAction} from './Confirmation.js?v=u02l03-1';
+import {confirmAction} from './Confirmation.js?v=u02l03-2';
 const copy=x=>JSON.parse(JSON.stringify(x));
 const sessions=new Map();
 const palette=[['Yellow','#e5b92e'],['Green','#57945b'],['Blue','#4c88c7'],['Pink','#cf6594'],['Orange','#d77f35'],['Brown','#72503c']];
