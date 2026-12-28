@@ -1,4 +1,4 @@
-import {renderCharacterMatch,bindCharacterMatch} from './CharacterMatch.js?v=u02l03-3';
+import {renderCharacterMatch,bindCharacterMatch} from './CharacterMatch.js?v=u02l03-4';
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const text=x=>typeof x==='string'?x:x?.text||x?.question||'';
 const input=(key,v,hint,area=false)=>area?`<textarea data-field="${key}" aria-label="${esc(hint)}" placeholder="${esc(hint)}">${esc(v[key]||'')}</textarea>`:`<input data-field="${key}" value="${esc(v[key]||'')}" aria-label="${esc(hint)}" placeholder="${esc(hint)}">`;

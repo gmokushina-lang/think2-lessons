@@ -1,4 +1,4 @@
-import {applyFunctionalFramework} from './U01-L04-Framework.js?v=u02l03-3';
+import {applyFunctionalFramework} from './U01-L04-Framework.js?v=u02l03-4';
 const assets='public/assets/lessons/U01-L04';
 const keyLanguage=['That’s a great idea.','You’ve got to make it happen.','You should definitely do it.','I’ll help you if you want.'];
 const dialogue=[
