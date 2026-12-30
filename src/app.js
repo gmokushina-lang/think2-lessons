@@ -1,15 +1,15 @@
-import {bindNextLesson,renderNextTeacher} from './components/NextLessonTasks.js?v=u02l04-1';
-import {bindLosTopos,renderLosToposTeacher} from './components/LosToposTasks.js?v=u02l04-1';
-import {bindBook} from './components/BookTasks.js?v=u02l04-1';
-import {bindQuest} from './components/QuestView.js?v=u02l04-1';
-import {renderMFP} from './components/MFPTeacherNotes.js?v=u02l04-1';
-import {ScreenAnnotations} from './components/ScreenAnnotations.js?v=u02l04-1';
-import {bindWordInteractions} from './components/WordInteractions.js?v=u02l04-1';
-import {confirmAction} from './components/Confirmation.js?v=u02l04-1';
-import {AudioPlayer} from './components/AudioPlayer.js?v=u02l04-1';
-import {Whiteboard} from './components/Whiteboard.js?v=u02l04-1';
-import {renderTask,esc} from './components/Tasks.js?v=u02l04-1';
-const manifest=await fetch('src/data/manifest.json?v=u02l04-1',{cache:'no-store'}).then(r=>r.json());
+import {bindNextLesson,renderNextTeacher} from './components/NextLessonTasks.js?v=u02l04-2';
+import {bindLosTopos,renderLosToposTeacher} from './components/LosToposTasks.js?v=u02l04-2';
+import {bindBook} from './components/BookTasks.js?v=u02l04-2';
+import {bindQuest} from './components/QuestView.js?v=u02l04-2';
+import {renderMFP} from './components/MFPTeacherNotes.js?v=u02l04-2';
+import {ScreenAnnotations} from './components/ScreenAnnotations.js?v=u02l04-2';
+import {bindWordInteractions} from './components/WordInteractions.js?v=u02l04-2';
+import {confirmAction} from './components/Confirmation.js?v=u02l04-2';
+import {AudioPlayer} from './components/AudioPlayer.js?v=u02l04-2';
+import {Whiteboard} from './components/Whiteboard.js?v=u02l04-2';
+import {renderTask,esc} from './components/Tasks.js?v=u02l04-2';
+const manifest=await fetch('src/data/manifest.json?v=u02l04-2',{cache:'no-store'}).then(r=>r.json());
 const bookAudioTimes=new Map();
 let lesson,profiles,key,state,board,screenAnnotations=null;
 let teacher=false,revealed=false,profileIndex=0,evidenceIndex=0,gapIndex=0,selectedToken=null,players=[],timer=null,seconds=90,ticking=false;
@@ -17,7 +17,7 @@ const app=document.querySelector('#app'),overlays=document.querySelector('#overl
 async function loadLesson(id){
  const entry=manifest.lessons.find(x=>x.lesson_id===id&&x.data_file);
  if(!entry)throw Error('This lesson is still in development.');
- lesson=(await import('./data/'+entry.data_file+'?v=u02l04-1')).default;
+ lesson=(await import('./data/'+entry.data_file+'?v=u02l04-2')).default;
  if(lesson.id!==id||!Array.isArray(lesson.screens)||!lesson.screens.length)throw Error('Invalid lesson data');
  if(lesson.bookLesson)lesson.listeningScripts=await fetch('src/data/U01-L02-transcripts.json').then(r=>r.json());
  profiles=lesson.profilesFile?await fetch('src/data/'+lesson.profilesFile).then(r=>r.json()):[];

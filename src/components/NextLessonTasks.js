@@ -1,10 +1,10 @@
-import {renderYet,bindYet} from './YetLesson.js?v=u02l04-1';
-import {renderPermission,bindPermission} from './PermissionLesson.js?v=u02l04-1';
-import {renderDuration,bindDuration} from './DurationLesson.js?v=u02l04-1';
-import {renderCourseLesson,bindCourseLesson} from './CourseLessonTasks.js?v=u02l04-1';
-import {renderProjectSpeaking,bindProjectSpeaking} from './ProjectSpeakingTasks.js?v=u02l04-1';
-import {renderAppreciationWarmup,bindAppreciationWarmup} from './AppreciationWarmup.js?v=u02l04-1';
-import {renderRoleSupport,bindRoleSupport} from './RoleSupport.js?v=u02l04-1';
+import {renderYet,bindYet} from './YetLesson.js?v=u02l04-2';
+import {renderPermission,bindPermission} from './PermissionLesson.js?v=u02l04-2';
+import {renderDuration,bindDuration} from './DurationLesson.js?v=u02l04-2';
+import {renderCourseLesson,bindCourseLesson} from './CourseLessonTasks.js?v=u02l04-2';
+import {renderProjectSpeaking,bindProjectSpeaking} from './ProjectSpeakingTasks.js?v=u02l04-2';
+import {renderAppreciationWarmup,bindAppreciationWarmup} from './AppreciationWarmup.js?v=u02l04-2';
+import {renderRoleSupport,bindRoleSupport} from './RoleSupport.js?v=u02l04-2';
 const e=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const txt=x=>typeof x==='string'?x:x?.text||x?.question||'';
 const input=(key,v,hint,area=false)=>area?`<textarea data-field="${e(key)}" aria-label="${e(hint)}" placeholder="${e(hint)}">${e(v[key]||'')}</textarea>`:`<input data-field="${e(key)}" aria-label="${e(hint)}" placeholder="${e(hint)}" value="${e(v[key]||'')}">`;

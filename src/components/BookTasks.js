@@ -1,4 +1,4 @@
-import {renderQuestSpecial,bindQuest} from './QuestView.js?v=u02l04-1';
+import {renderQuestSpecial,bindQuest} from './QuestView.js?v=u02l04-2';
 const e=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const input=(key,value,hint='Your answer',area=false)=>area?`<textarea data-field="${key}" aria-label="${e(hint)}" placeholder="${e(hint)}">${e(value||'')}</textarea>`:`<input data-field="${key}" value="${e(value||'')}" aria-label="${e(hint)}" placeholder="${e(hint)}">`;
 const choice=(key,value,label,values)=>`<button data-choice-key="${key}" data-choice-value="${e(value)}" class="${values[key]===value?'selected':''}" aria-pressed="${values[key]===value}">${e(label)}</button>`;
