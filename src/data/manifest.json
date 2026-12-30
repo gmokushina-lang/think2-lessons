@@ -305,11 +305,13 @@
       "textbook_pages": "SB p. 24–25",
       "screens": [],
       "teacher_notes": [],
-      "status": "not_started",
-      "source_note": "По загруженному Think 2 SB: p. 24–25. Основной контент и порядок привязаны к книге; CELTA-этапы и ОГЭ-вставка — авторские. WB не предоставлен.",
+      "status": "available",
+      "source_note": "Original corrected programme row verified; SBpp24–25 ex1–11 and printed examples retained; TB T24–25 keys. All10 thinking verbs, original2.04 audio/script. Complete dictionary notebook writing and p120 pronunciation are follow-up; core50min includes supported meaning work, source controlled practice and advice task.",
       "source_status": "SB pages verified; lesson tasks adapted",
-      "lesson_type": "Чтение",
-      "lesson_framework": "C · Reading"
+      "lesson_type": "Чтение + грамматика",
+      "lesson_framework": "C · Reading + A · Grammar",
+      "data_file": "U02-L04.js",
+      "screen_count": 13
     },
     {
       "sequence": 12,

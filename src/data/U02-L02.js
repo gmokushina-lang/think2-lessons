@@ -1,4 +1,4 @@
-import previous from './U02-L01.js?v=u02l03-5';
+import previous from './U02-L01.js?v=u02l04-1';
 const stage=(id,title,instruction,time,source,notes,icq,ccq,answers)=>({id,type:'nextLesson',durationLesson:true,title,instruction,time,source,stage:title,stageAim:instruction,notes,icq,ccq,answers,interaction:'Individual attempt → learner self-check → teacher comparison.',problems:'Allow processing time and a fictional role. Correct only actual learner errors. Do not equate clicking with communicative success.',feedback:'Elicit a reason, allow self-repair, then confirm. During freer speech respond to content before delayed accuracy feedback.'});
 export default {
  id:'U02-L02',title:'How long have you studied…?',unit:'A good education',unitLabel:'Unit 2 · Lesson 2',minutes:50,stateVersion:1,

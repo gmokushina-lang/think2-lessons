@@ -1,0 +1,150 @@
+{
+  "id": "U02-L04",
+  "programmeSource": "Original corrected XLSX sheet 110 уроков, U02-L04",
+  "minutes": 50,
+  "framework": {
+    "type": "C · Reading + A · Grammar, supporting Vocabulary",
+    "route": "Visual context → blocking vocabulary/prediction → gist → original detail read-and-listen → text purpose/headings → article clarification → source controlled practice → contextual thinking verbs → controlled lexical practice → advice → content/accuracy feedback.",
+    "scope": "All SB pp.24–25 ex.1–11 and printed examples retained. Ex.9 full independent dictionary-definition writing is follow-up; class matching is a supported adaptation with all ten items. p120 pronunciation is an optional extension, not claimed as completed within 50 minutes. Original audio2.04 and full article script available by button."
+  },
+  "sourceCoverage": [
+    {
+      "ex": 1,
+      "items": 2,
+      "screen": "context",
+      "media": "two original source photographs"
+    },
+    {
+      "ex": 2,
+      "items": 5,
+      "screen": "detail",
+      "media": "original2.04 + full four-paragraph text and collapsed script"
+    },
+    {
+      "ex": 3,
+      "items": "threegoals + all original guitar-example lines",
+      "screen": "advice-plan/advice"
+    },
+    {
+      "ex": 4,
+      "items": "4originaloptions",
+      "screen": "text-purpose",
+      "key": "C"
+    },
+    {
+      "ex": 5,
+      "items": "5titles,4paragraphs",
+      "screen": "text-purpose",
+      "key": "1D2A3E4B extraC"
+    },
+    {
+      "ex": 6,
+      "items": "3source markers;4rule gaps;all printedrule examples",
+      "screen": "articles",
+      "key": "a an the zero"
+    },
+    {
+      "ex": 7,
+      "items": "fixed0 +5sentences/8gaps",
+      "screen": "article-practice set1"
+    },
+    {
+      "ex": 8,
+      "items": "fixed0 +7gaps/fulltext",
+      "screen": "article-practice set2"
+    },
+    {
+      "ex": 9,
+      "items": 10,
+      "screen": "verbs",
+      "adaptation": "class definition matching; full dictionary notebook follow-up"
+    },
+    {
+      "ex": 10,
+      "items": 10,
+      "screen": "verb-practice",
+      "key": [
+        "think",
+        "believe",
+        "imagine",
+        "realised",
+        "believe",
+        "recognise",
+        "guess",
+        "concentrate",
+        "wondered",
+        "suppose"
+      ]
+    },
+    {
+      "ex": 11,
+      "items": 5,
+      "screen": "advice-plan",
+      "note": "Alloriginal questions available; relevant selection within core; remaining personaldiscussion optional"
+    }
+  ],
+  "audio": "Verified supplied filename Thk2e_BE_L2_SB_Unit_2_p24_t04.mp3; script = original supplied SB article.",
+  "optional": "p120 wordstress follow-up, not completed-core claim.",
+  "teacherAuthored": [
+    "blocking meaning check",
+    "gist setup",
+    "definition matching interaction",
+    "coach rolecards",
+    "8homework articlechoices"
+  ],
+  "timing": [
+    {
+      "id": "context",
+      "time": "0–3 min"
+    },
+    {
+      "id": "blocking",
+      "time": "3–5 min"
+    },
+    {
+      "id": "gist",
+      "time": "5–8 min"
+    },
+    {
+      "id": "detail",
+      "time": "8–14 min"
+    },
+    {
+      "id": "text-purpose",
+      "time": "14–17 min"
+    },
+    {
+      "id": "articles",
+      "time": "17–24 min"
+    },
+    {
+      "id": "article-practice",
+      "time": "24–30 min"
+    },
+    {
+      "id": "verbs",
+      "time": "30–36 min"
+    },
+    {
+      "id": "verb-practice",
+      "time": "36–40 min"
+    },
+    {
+      "id": "advice-plan",
+      "time": "40–43 min"
+    },
+    {
+      "id": "advice",
+      "time": "43–47 min"
+    },
+    {
+      "id": "feedback",
+      "time": "47–49 min"
+    },
+    {
+      "id": "exit",
+      "time": "49–50 min"
+    }
+  ],
+  "testedLanguage": "No UnitTest or official OGE status asserted."
+}
